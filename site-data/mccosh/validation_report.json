@@ -1,1 +1,0 @@
-{"frames_checked":12,"metrics":{"pedestrian":{"tp":149,"fp":47,"fn":134,"precision":0.7602040816326531,"recall":0.5265017667844523,"f1":0.6221294363256785},"vehicle":{"tp":10,"fp":6,"fn":0,"precision":0.625,"recall":1.0,"f1":0.7692307692307693}}}

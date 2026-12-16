@@ -1,0 +1,5252 @@
+{
+  "format": "campusflow_public_case_v1",
+  "site_id": "mccosh",
+  "title": "McCosh Walk at Washington Road",
+  "description": "An intersection of McCosh Walk, a major campus pedestrian corridor, and Washington Road.",
+  "analysis": {
+    "source_start_seconds": 0.0,
+    "source_end_seconds": 657.7237333333334,
+    "duration_seconds": 657.7237333333334,
+    "sample_fps": 10.0,
+    "frame": {
+      "width": 1920,
+      "height": 1080
+    },
+    "registration_reference_seconds": 130.013167,
+    "activity": {
+      "processed_frames": 6568,
+      "mean_pedestrians_per_processed_frame": 17.85033495736906,
+      "mean_vehicles_per_processed_frame": 0.7570036540803897
+    },
+    "timeline": [
+      {
+        "second": 0,
+        "processed_frames": 10,
+        "pedestrian_observations": 68,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 1,
+        "processed_frames": 10,
+        "pedestrian_observations": 108,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 2,
+        "processed_frames": 10,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 3,
+        "processed_frames": 10,
+        "pedestrian_observations": 132,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 4,
+        "processed_frames": 10,
+        "pedestrian_observations": 123,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 5,
+        "processed_frames": 10,
+        "pedestrian_observations": 125,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 6,
+        "processed_frames": 10,
+        "pedestrian_observations": 113,
+        "vehicle_observations": 26
+      },
+      {
+        "second": 7,
+        "processed_frames": 10,
+        "pedestrian_observations": 117,
+        "vehicle_observations": 25
+      },
+      {
+        "second": 8,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 24
+      },
+      {
+        "second": 9,
+        "processed_frames": 10,
+        "pedestrian_observations": 142,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 10,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 18
+      },
+      {
+        "second": 11,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 33
+      },
+      {
+        "second": 12,
+        "processed_frames": 10,
+        "pedestrian_observations": 139,
+        "vehicle_observations": 30
+      },
+      {
+        "second": 13,
+        "processed_frames": 10,
+        "pedestrian_observations": 135,
+        "vehicle_observations": 27
+      },
+      {
+        "second": 14,
+        "processed_frames": 10,
+        "pedestrian_observations": 111,
+        "vehicle_observations": 31
+      },
+      {
+        "second": 15,
+        "processed_frames": 10,
+        "pedestrian_observations": 128,
+        "vehicle_observations": 23
+      },
+      {
+        "second": 16,
+        "processed_frames": 11,
+        "pedestrian_observations": 140,
+        "vehicle_observations": 15
+      },
+      {
+        "second": 17,
+        "processed_frames": 10,
+        "pedestrian_observations": 126,
+        "vehicle_observations": 13
+      },
+      {
+        "second": 18,
+        "processed_frames": 10,
+        "pedestrian_observations": 108,
+        "vehicle_observations": 21
+      },
+      {
+        "second": 19,
+        "processed_frames": 10,
+        "pedestrian_observations": 98,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 20,
+        "processed_frames": 10,
+        "pedestrian_observations": 107,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 21,
+        "processed_frames": 10,
+        "pedestrian_observations": 103,
+        "vehicle_observations": 4
+      },
+      {
+        "second": 22,
+        "processed_frames": 10,
+        "pedestrian_observations": 124,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 23,
+        "processed_frames": 10,
+        "pedestrian_observations": 142,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 24,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 25,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 26,
+        "processed_frames": 10,
+        "pedestrian_observations": 179,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 27,
+        "processed_frames": 10,
+        "pedestrian_observations": 131,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 28,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 29,
+        "processed_frames": 10,
+        "pedestrian_observations": 159,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 30,
+        "processed_frames": 10,
+        "pedestrian_observations": 129,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 31,
+        "processed_frames": 10,
+        "pedestrian_observations": 160,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 32,
+        "processed_frames": 10,
+        "pedestrian_observations": 139,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 33,
+        "processed_frames": 9,
+        "pedestrian_observations": 90,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 34,
+        "processed_frames": 10,
+        "pedestrian_observations": 106,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 35,
+        "processed_frames": 10,
+        "pedestrian_observations": 100,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 36,
+        "processed_frames": 10,
+        "pedestrian_observations": 119,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 37,
+        "processed_frames": 10,
+        "pedestrian_observations": 118,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 38,
+        "processed_frames": 10,
+        "pedestrian_observations": 138,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 39,
+        "processed_frames": 10,
+        "pedestrian_observations": 133,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 40,
+        "processed_frames": 10,
+        "pedestrian_observations": 131,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 41,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 42,
+        "processed_frames": 10,
+        "pedestrian_observations": 158,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 43,
+        "processed_frames": 10,
+        "pedestrian_observations": 157,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 44,
+        "processed_frames": 10,
+        "pedestrian_observations": 144,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 45,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 46,
+        "processed_frames": 10,
+        "pedestrian_observations": 122,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 47,
+        "processed_frames": 10,
+        "pedestrian_observations": 126,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 48,
+        "processed_frames": 10,
+        "pedestrian_observations": 123,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 49,
+        "processed_frames": 10,
+        "pedestrian_observations": 129,
+        "vehicle_observations": 8
+      },
+      {
+        "second": 50,
+        "processed_frames": 11,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 51,
+        "processed_frames": 10,
+        "pedestrian_observations": 112,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 52,
+        "processed_frames": 10,
+        "pedestrian_observations": 127,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 53,
+        "processed_frames": 10,
+        "pedestrian_observations": 141,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 54,
+        "processed_frames": 10,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 55,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 56,
+        "processed_frames": 10,
+        "pedestrian_observations": 153,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 57,
+        "processed_frames": 10,
+        "pedestrian_observations": 161,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 58,
+        "processed_frames": 10,
+        "pedestrian_observations": 172,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 59,
+        "processed_frames": 10,
+        "pedestrian_observations": 166,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 60,
+        "processed_frames": 10,
+        "pedestrian_observations": 161,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 61,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 62,
+        "processed_frames": 10,
+        "pedestrian_observations": 140,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 63,
+        "processed_frames": 10,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 64,
+        "processed_frames": 10,
+        "pedestrian_observations": 175,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 65,
+        "processed_frames": 10,
+        "pedestrian_observations": 169,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 66,
+        "processed_frames": 9,
+        "pedestrian_observations": 113,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 67,
+        "processed_frames": 10,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 68,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 69,
+        "processed_frames": 10,
+        "pedestrian_observations": 118,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 70,
+        "processed_frames": 10,
+        "pedestrian_observations": 108,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 71,
+        "processed_frames": 10,
+        "pedestrian_observations": 129,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 72,
+        "processed_frames": 10,
+        "pedestrian_observations": 112,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 73,
+        "processed_frames": 10,
+        "pedestrian_observations": 116,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 74,
+        "processed_frames": 10,
+        "pedestrian_observations": 126,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 75,
+        "processed_frames": 10,
+        "pedestrian_observations": 151,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 76,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 77,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 78,
+        "processed_frames": 10,
+        "pedestrian_observations": 160,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 79,
+        "processed_frames": 10,
+        "pedestrian_observations": 164,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 80,
+        "processed_frames": 10,
+        "pedestrian_observations": 161,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 81,
+        "processed_frames": 10,
+        "pedestrian_observations": 157,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 82,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 83,
+        "processed_frames": 11,
+        "pedestrian_observations": 196,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 84,
+        "processed_frames": 10,
+        "pedestrian_observations": 172,
+        "vehicle_observations": 6
+      },
+      {
+        "second": 85,
+        "processed_frames": 10,
+        "pedestrian_observations": 165,
+        "vehicle_observations": 1
+      },
+      {
+        "second": 86,
+        "processed_frames": 10,
+        "pedestrian_observations": 203,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 87,
+        "processed_frames": 10,
+        "pedestrian_observations": 180,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 88,
+        "processed_frames": 10,
+        "pedestrian_observations": 165,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 89,
+        "processed_frames": 10,
+        "pedestrian_observations": 165,
+        "vehicle_observations": 2
+      },
+      {
+        "second": 90,
+        "processed_frames": 10,
+        "pedestrian_observations": 171,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 91,
+        "processed_frames": 10,
+        "pedestrian_observations": 161,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 92,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 93,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 94,
+        "processed_frames": 10,
+        "pedestrian_observations": 140,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 95,
+        "processed_frames": 10,
+        "pedestrian_observations": 135,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 96,
+        "processed_frames": 10,
+        "pedestrian_observations": 132,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 97,
+        "processed_frames": 10,
+        "pedestrian_observations": 126,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 98,
+        "processed_frames": 10,
+        "pedestrian_observations": 118,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 99,
+        "processed_frames": 10,
+        "pedestrian_observations": 132,
+        "vehicle_observations": 1
+      },
+      {
+        "second": 100,
+        "processed_frames": 9,
+        "pedestrian_observations": 126,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 101,
+        "processed_frames": 10,
+        "pedestrian_observations": 162,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 102,
+        "processed_frames": 10,
+        "pedestrian_observations": 190,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 103,
+        "processed_frames": 10,
+        "pedestrian_observations": 166,
+        "vehicle_observations": 8
+      },
+      {
+        "second": 104,
+        "processed_frames": 10,
+        "pedestrian_observations": 171,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 105,
+        "processed_frames": 10,
+        "pedestrian_observations": 177,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 106,
+        "processed_frames": 10,
+        "pedestrian_observations": 183,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 107,
+        "processed_frames": 10,
+        "pedestrian_observations": 186,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 108,
+        "processed_frames": 10,
+        "pedestrian_observations": 200,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 109,
+        "processed_frames": 10,
+        "pedestrian_observations": 162,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 110,
+        "processed_frames": 10,
+        "pedestrian_observations": 149,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 111,
+        "processed_frames": 10,
+        "pedestrian_observations": 203,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 112,
+        "processed_frames": 10,
+        "pedestrian_observations": 206,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 113,
+        "processed_frames": 10,
+        "pedestrian_observations": 206,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 114,
+        "processed_frames": 10,
+        "pedestrian_observations": 232,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 115,
+        "processed_frames": 10,
+        "pedestrian_observations": 221,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 116,
+        "processed_frames": 11,
+        "pedestrian_observations": 260,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 117,
+        "processed_frames": 10,
+        "pedestrian_observations": 209,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 118,
+        "processed_frames": 10,
+        "pedestrian_observations": 226,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 119,
+        "processed_frames": 10,
+        "pedestrian_observations": 226,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 120,
+        "processed_frames": 10,
+        "pedestrian_observations": 199,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 121,
+        "processed_frames": 10,
+        "pedestrian_observations": 217,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 122,
+        "processed_frames": 10,
+        "pedestrian_observations": 220,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 123,
+        "processed_frames": 10,
+        "pedestrian_observations": 207,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 124,
+        "processed_frames": 10,
+        "pedestrian_observations": 196,
+        "vehicle_observations": 4
+      },
+      {
+        "second": 125,
+        "processed_frames": 10,
+        "pedestrian_observations": 206,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 126,
+        "processed_frames": 10,
+        "pedestrian_observations": 151,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 127,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 128,
+        "processed_frames": 10,
+        "pedestrian_observations": 170,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 129,
+        "processed_frames": 10,
+        "pedestrian_observations": 195,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 130,
+        "processed_frames": 10,
+        "pedestrian_observations": 173,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 131,
+        "processed_frames": 10,
+        "pedestrian_observations": 153,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 132,
+        "processed_frames": 10,
+        "pedestrian_observations": 151,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 133,
+        "processed_frames": 9,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 134,
+        "processed_frames": 10,
+        "pedestrian_observations": 205,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 135,
+        "processed_frames": 10,
+        "pedestrian_observations": 267,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 136,
+        "processed_frames": 10,
+        "pedestrian_observations": 265,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 137,
+        "processed_frames": 10,
+        "pedestrian_observations": 261,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 138,
+        "processed_frames": 10,
+        "pedestrian_observations": 245,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 139,
+        "processed_frames": 10,
+        "pedestrian_observations": 239,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 140,
+        "processed_frames": 10,
+        "pedestrian_observations": 240,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 141,
+        "processed_frames": 10,
+        "pedestrian_observations": 267,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 142,
+        "processed_frames": 10,
+        "pedestrian_observations": 230,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 143,
+        "processed_frames": 10,
+        "pedestrian_observations": 243,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 144,
+        "processed_frames": 10,
+        "pedestrian_observations": 256,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 145,
+        "processed_frames": 10,
+        "pedestrian_observations": 262,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 146,
+        "processed_frames": 10,
+        "pedestrian_observations": 208,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 147,
+        "processed_frames": 10,
+        "pedestrian_observations": 203,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 148,
+        "processed_frames": 10,
+        "pedestrian_observations": 196,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 149,
+        "processed_frames": 10,
+        "pedestrian_observations": 220,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 150,
+        "processed_frames": 11,
+        "pedestrian_observations": 220,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 151,
+        "processed_frames": 10,
+        "pedestrian_observations": 199,
+        "vehicle_observations": 18
+      },
+      {
+        "second": 152,
+        "processed_frames": 10,
+        "pedestrian_observations": 244,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 153,
+        "processed_frames": 10,
+        "pedestrian_observations": 219,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 154,
+        "processed_frames": 10,
+        "pedestrian_observations": 239,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 155,
+        "processed_frames": 10,
+        "pedestrian_observations": 231,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 156,
+        "processed_frames": 10,
+        "pedestrian_observations": 255,
+        "vehicle_observations": 6
+      },
+      {
+        "second": 157,
+        "processed_frames": 10,
+        "pedestrian_observations": 258,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 158,
+        "processed_frames": 10,
+        "pedestrian_observations": 288,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 159,
+        "processed_frames": 10,
+        "pedestrian_observations": 267,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 160,
+        "processed_frames": 10,
+        "pedestrian_observations": 300,
+        "vehicle_observations": 6
+      },
+      {
+        "second": 161,
+        "processed_frames": 10,
+        "pedestrian_observations": 300,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 162,
+        "processed_frames": 10,
+        "pedestrian_observations": 276,
+        "vehicle_observations": 15
+      },
+      {
+        "second": 163,
+        "processed_frames": 10,
+        "pedestrian_observations": 249,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 164,
+        "processed_frames": 10,
+        "pedestrian_observations": 246,
+        "vehicle_observations": 16
+      },
+      {
+        "second": 165,
+        "processed_frames": 10,
+        "pedestrian_observations": 256,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 166,
+        "processed_frames": 9,
+        "pedestrian_observations": 210,
+        "vehicle_observations": 5
+      },
+      {
+        "second": 167,
+        "processed_frames": 10,
+        "pedestrian_observations": 235,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 168,
+        "processed_frames": 10,
+        "pedestrian_observations": 249,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 169,
+        "processed_frames": 10,
+        "pedestrian_observations": 248,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 170,
+        "processed_frames": 10,
+        "pedestrian_observations": 287,
+        "vehicle_observations": 2
+      },
+      {
+        "second": 171,
+        "processed_frames": 10,
+        "pedestrian_observations": 263,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 172,
+        "processed_frames": 10,
+        "pedestrian_observations": 227,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 173,
+        "processed_frames": 10,
+        "pedestrian_observations": 269,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 174,
+        "processed_frames": 10,
+        "pedestrian_observations": 282,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 175,
+        "processed_frames": 10,
+        "pedestrian_observations": 257,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 176,
+        "processed_frames": 10,
+        "pedestrian_observations": 267,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 177,
+        "processed_frames": 10,
+        "pedestrian_observations": 278,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 178,
+        "processed_frames": 10,
+        "pedestrian_observations": 257,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 179,
+        "processed_frames": 10,
+        "pedestrian_observations": 234,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 180,
+        "processed_frames": 10,
+        "pedestrian_observations": 254,
+        "vehicle_observations": 18
+      },
+      {
+        "second": 181,
+        "processed_frames": 10,
+        "pedestrian_observations": 253,
+        "vehicle_observations": 16
+      },
+      {
+        "second": 182,
+        "processed_frames": 10,
+        "pedestrian_observations": 228,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 183,
+        "processed_frames": 11,
+        "pedestrian_observations": 284,
+        "vehicle_observations": 1
+      },
+      {
+        "second": 184,
+        "processed_frames": 10,
+        "pedestrian_observations": 277,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 185,
+        "processed_frames": 10,
+        "pedestrian_observations": 313,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 186,
+        "processed_frames": 10,
+        "pedestrian_observations": 294,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 187,
+        "processed_frames": 10,
+        "pedestrian_observations": 275,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 188,
+        "processed_frames": 10,
+        "pedestrian_observations": 270,
+        "vehicle_observations": 6
+      },
+      {
+        "second": 189,
+        "processed_frames": 10,
+        "pedestrian_observations": 292,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 190,
+        "processed_frames": 10,
+        "pedestrian_observations": 265,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 191,
+        "processed_frames": 10,
+        "pedestrian_observations": 291,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 192,
+        "processed_frames": 10,
+        "pedestrian_observations": 277,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 193,
+        "processed_frames": 10,
+        "pedestrian_observations": 263,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 194,
+        "processed_frames": 10,
+        "pedestrian_observations": 237,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 195,
+        "processed_frames": 10,
+        "pedestrian_observations": 266,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 196,
+        "processed_frames": 10,
+        "pedestrian_observations": 292,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 197,
+        "processed_frames": 10,
+        "pedestrian_observations": 302,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 198,
+        "processed_frames": 10,
+        "pedestrian_observations": 249,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 199,
+        "processed_frames": 10,
+        "pedestrian_observations": 210,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 200,
+        "processed_frames": 9,
+        "pedestrian_observations": 164,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 201,
+        "processed_frames": 10,
+        "pedestrian_observations": 180,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 202,
+        "processed_frames": 10,
+        "pedestrian_observations": 168,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 203,
+        "processed_frames": 10,
+        "pedestrian_observations": 180,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 204,
+        "processed_frames": 10,
+        "pedestrian_observations": 185,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 205,
+        "processed_frames": 10,
+        "pedestrian_observations": 187,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 206,
+        "processed_frames": 10,
+        "pedestrian_observations": 198,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 207,
+        "processed_frames": 10,
+        "pedestrian_observations": 200,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 208,
+        "processed_frames": 10,
+        "pedestrian_observations": 246,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 209,
+        "processed_frames": 10,
+        "pedestrian_observations": 263,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 210,
+        "processed_frames": 10,
+        "pedestrian_observations": 250,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 211,
+        "processed_frames": 10,
+        "pedestrian_observations": 230,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 212,
+        "processed_frames": 10,
+        "pedestrian_observations": 206,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 213,
+        "processed_frames": 10,
+        "pedestrian_observations": 179,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 214,
+        "processed_frames": 10,
+        "pedestrian_observations": 188,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 215,
+        "processed_frames": 10,
+        "pedestrian_observations": 195,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 216,
+        "processed_frames": 11,
+        "pedestrian_observations": 191,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 217,
+        "processed_frames": 10,
+        "pedestrian_observations": 184,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 218,
+        "processed_frames": 10,
+        "pedestrian_observations": 192,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 219,
+        "processed_frames": 10,
+        "pedestrian_observations": 176,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 220,
+        "processed_frames": 10,
+        "pedestrian_observations": 163,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 221,
+        "processed_frames": 10,
+        "pedestrian_observations": 154,
+        "vehicle_observations": 13
+      },
+      {
+        "second": 222,
+        "processed_frames": 10,
+        "pedestrian_observations": 128,
+        "vehicle_observations": 13
+      },
+      {
+        "second": 223,
+        "processed_frames": 10,
+        "pedestrian_observations": 149,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 224,
+        "processed_frames": 10,
+        "pedestrian_observations": 147,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 225,
+        "processed_frames": 10,
+        "pedestrian_observations": 144,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 226,
+        "processed_frames": 10,
+        "pedestrian_observations": 166,
+        "vehicle_observations": 23
+      },
+      {
+        "second": 227,
+        "processed_frames": 10,
+        "pedestrian_observations": 144,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 228,
+        "processed_frames": 10,
+        "pedestrian_observations": 144,
+        "vehicle_observations": 28
+      },
+      {
+        "second": 229,
+        "processed_frames": 10,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 26
+      },
+      {
+        "second": 230,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 23
+      },
+      {
+        "second": 231,
+        "processed_frames": 10,
+        "pedestrian_observations": 159,
+        "vehicle_observations": 33
+      },
+      {
+        "second": 232,
+        "processed_frames": 10,
+        "pedestrian_observations": 129,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 233,
+        "processed_frames": 9,
+        "pedestrian_observations": 115,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 234,
+        "processed_frames": 10,
+        "pedestrian_observations": 138,
+        "vehicle_observations": 23
+      },
+      {
+        "second": 235,
+        "processed_frames": 10,
+        "pedestrian_observations": 127,
+        "vehicle_observations": 26
+      },
+      {
+        "second": 236,
+        "processed_frames": 10,
+        "pedestrian_observations": 140,
+        "vehicle_observations": 21
+      },
+      {
+        "second": 237,
+        "processed_frames": 10,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 18
+      },
+      {
+        "second": 238,
+        "processed_frames": 10,
+        "pedestrian_observations": 127,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 239,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 240,
+        "processed_frames": 10,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 241,
+        "processed_frames": 10,
+        "pedestrian_observations": 154,
+        "vehicle_observations": 17
+      },
+      {
+        "second": 242,
+        "processed_frames": 10,
+        "pedestrian_observations": 181,
+        "vehicle_observations": 4
+      },
+      {
+        "second": 243,
+        "processed_frames": 10,
+        "pedestrian_observations": 186,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 244,
+        "processed_frames": 10,
+        "pedestrian_observations": 181,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 245,
+        "processed_frames": 10,
+        "pedestrian_observations": 153,
+        "vehicle_observations": 8
+      },
+      {
+        "second": 246,
+        "processed_frames": 10,
+        "pedestrian_observations": 170,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 247,
+        "processed_frames": 10,
+        "pedestrian_observations": 191,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 248,
+        "processed_frames": 10,
+        "pedestrian_observations": 195,
+        "vehicle_observations": 3
+      },
+      {
+        "second": 249,
+        "processed_frames": 10,
+        "pedestrian_observations": 202,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 250,
+        "processed_frames": 11,
+        "pedestrian_observations": 222,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 251,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 252,
+        "processed_frames": 10,
+        "pedestrian_observations": 213,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 253,
+        "processed_frames": 10,
+        "pedestrian_observations": 240,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 254,
+        "processed_frames": 10,
+        "pedestrian_observations": 245,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 255,
+        "processed_frames": 10,
+        "pedestrian_observations": 262,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 256,
+        "processed_frames": 10,
+        "pedestrian_observations": 227,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 257,
+        "processed_frames": 10,
+        "pedestrian_observations": 206,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 258,
+        "processed_frames": 10,
+        "pedestrian_observations": 213,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 259,
+        "processed_frames": 10,
+        "pedestrian_observations": 184,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 260,
+        "processed_frames": 10,
+        "pedestrian_observations": 204,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 261,
+        "processed_frames": 10,
+        "pedestrian_observations": 215,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 262,
+        "processed_frames": 10,
+        "pedestrian_observations": 186,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 263,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 264,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 265,
+        "processed_frames": 10,
+        "pedestrian_observations": 154,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 266,
+        "processed_frames": 9,
+        "pedestrian_observations": 149,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 267,
+        "processed_frames": 10,
+        "pedestrian_observations": 140,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 268,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 269,
+        "processed_frames": 10,
+        "pedestrian_observations": 200,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 270,
+        "processed_frames": 10,
+        "pedestrian_observations": 174,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 271,
+        "processed_frames": 10,
+        "pedestrian_observations": 169,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 272,
+        "processed_frames": 10,
+        "pedestrian_observations": 145,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 273,
+        "processed_frames": 10,
+        "pedestrian_observations": 157,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 274,
+        "processed_frames": 10,
+        "pedestrian_observations": 162,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 275,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 276,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 277,
+        "processed_frames": 10,
+        "pedestrian_observations": 141,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 278,
+        "processed_frames": 10,
+        "pedestrian_observations": 164,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 279,
+        "processed_frames": 10,
+        "pedestrian_observations": 151,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 280,
+        "processed_frames": 10,
+        "pedestrian_observations": 137,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 281,
+        "processed_frames": 10,
+        "pedestrian_observations": 118,
+        "vehicle_observations": 3
+      },
+      {
+        "second": 282,
+        "processed_frames": 10,
+        "pedestrian_observations": 141,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 283,
+        "processed_frames": 11,
+        "pedestrian_observations": 167,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 284,
+        "processed_frames": 10,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 285,
+        "processed_frames": 10,
+        "pedestrian_observations": 162,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 286,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 5
+      },
+      {
+        "second": 287,
+        "processed_frames": 10,
+        "pedestrian_observations": 151,
+        "vehicle_observations": 8
+      },
+      {
+        "second": 288,
+        "processed_frames": 10,
+        "pedestrian_observations": 208,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 289,
+        "processed_frames": 10,
+        "pedestrian_observations": 179,
+        "vehicle_observations": 17
+      },
+      {
+        "second": 290,
+        "processed_frames": 10,
+        "pedestrian_observations": 150,
+        "vehicle_observations": 21
+      },
+      {
+        "second": 291,
+        "processed_frames": 10,
+        "pedestrian_observations": 170,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 292,
+        "processed_frames": 10,
+        "pedestrian_observations": 177,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 293,
+        "processed_frames": 10,
+        "pedestrian_observations": 173,
+        "vehicle_observations": 18
+      },
+      {
+        "second": 294,
+        "processed_frames": 10,
+        "pedestrian_observations": 173,
+        "vehicle_observations": 6
+      },
+      {
+        "second": 295,
+        "processed_frames": 10,
+        "pedestrian_observations": 139,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 296,
+        "processed_frames": 10,
+        "pedestrian_observations": 166,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 297,
+        "processed_frames": 10,
+        "pedestrian_observations": 222,
+        "vehicle_observations": 1
+      },
+      {
+        "second": 298,
+        "processed_frames": 10,
+        "pedestrian_observations": 174,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 299,
+        "processed_frames": 10,
+        "pedestrian_observations": 211,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 300,
+        "processed_frames": 9,
+        "pedestrian_observations": 199,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 301,
+        "processed_frames": 10,
+        "pedestrian_observations": 220,
+        "vehicle_observations": 1
+      },
+      {
+        "second": 302,
+        "processed_frames": 10,
+        "pedestrian_observations": 211,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 303,
+        "processed_frames": 10,
+        "pedestrian_observations": 193,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 304,
+        "processed_frames": 10,
+        "pedestrian_observations": 210,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 305,
+        "processed_frames": 10,
+        "pedestrian_observations": 211,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 306,
+        "processed_frames": 10,
+        "pedestrian_observations": 228,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 307,
+        "processed_frames": 10,
+        "pedestrian_observations": 283,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 308,
+        "processed_frames": 10,
+        "pedestrian_observations": 264,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 309,
+        "processed_frames": 10,
+        "pedestrian_observations": 269,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 310,
+        "processed_frames": 10,
+        "pedestrian_observations": 237,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 311,
+        "processed_frames": 10,
+        "pedestrian_observations": 226,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 312,
+        "processed_frames": 10,
+        "pedestrian_observations": 223,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 313,
+        "processed_frames": 10,
+        "pedestrian_observations": 225,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 314,
+        "processed_frames": 10,
+        "pedestrian_observations": 230,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 315,
+        "processed_frames": 10,
+        "pedestrian_observations": 277,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 316,
+        "processed_frames": 11,
+        "pedestrian_observations": 267,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 317,
+        "processed_frames": 10,
+        "pedestrian_observations": 249,
+        "vehicle_observations": 6
+      },
+      {
+        "second": 318,
+        "processed_frames": 10,
+        "pedestrian_observations": 276,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 319,
+        "processed_frames": 10,
+        "pedestrian_observations": 256,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 320,
+        "processed_frames": 10,
+        "pedestrian_observations": 258,
+        "vehicle_observations": 7
+      },
+      {
+        "second": 321,
+        "processed_frames": 10,
+        "pedestrian_observations": 269,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 322,
+        "processed_frames": 10,
+        "pedestrian_observations": 287,
+        "vehicle_observations": 2
+      },
+      {
+        "second": 323,
+        "processed_frames": 10,
+        "pedestrian_observations": 247,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 324,
+        "processed_frames": 10,
+        "pedestrian_observations": 248,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 325,
+        "processed_frames": 10,
+        "pedestrian_observations": 252,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 326,
+        "processed_frames": 10,
+        "pedestrian_observations": 219,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 327,
+        "processed_frames": 10,
+        "pedestrian_observations": 241,
+        "vehicle_observations": 2
+      },
+      {
+        "second": 328,
+        "processed_frames": 10,
+        "pedestrian_observations": 238,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 329,
+        "processed_frames": 10,
+        "pedestrian_observations": 207,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 330,
+        "processed_frames": 10,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 331,
+        "processed_frames": 10,
+        "pedestrian_observations": 139,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 332,
+        "processed_frames": 10,
+        "pedestrian_observations": 131,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 333,
+        "processed_frames": 9,
+        "pedestrian_observations": 140,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 334,
+        "processed_frames": 10,
+        "pedestrian_observations": 167,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 335,
+        "processed_frames": 10,
+        "pedestrian_observations": 200,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 336,
+        "processed_frames": 10,
+        "pedestrian_observations": 264,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 337,
+        "processed_frames": 10,
+        "pedestrian_observations": 267,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 338,
+        "processed_frames": 10,
+        "pedestrian_observations": 175,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 339,
+        "processed_frames": 10,
+        "pedestrian_observations": 176,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 340,
+        "processed_frames": 10,
+        "pedestrian_observations": 224,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 341,
+        "processed_frames": 10,
+        "pedestrian_observations": 222,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 342,
+        "processed_frames": 10,
+        "pedestrian_observations": 220,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 343,
+        "processed_frames": 10,
+        "pedestrian_observations": 246,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 344,
+        "processed_frames": 10,
+        "pedestrian_observations": 225,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 345,
+        "processed_frames": 10,
+        "pedestrian_observations": 244,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 346,
+        "processed_frames": 10,
+        "pedestrian_observations": 229,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 347,
+        "processed_frames": 10,
+        "pedestrian_observations": 233,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 348,
+        "processed_frames": 10,
+        "pedestrian_observations": 227,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 349,
+        "processed_frames": 10,
+        "pedestrian_observations": 159,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 350,
+        "processed_frames": 11,
+        "pedestrian_observations": 183,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 351,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 352,
+        "processed_frames": 10,
+        "pedestrian_observations": 154,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 353,
+        "processed_frames": 10,
+        "pedestrian_observations": 151,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 354,
+        "processed_frames": 10,
+        "pedestrian_observations": 178,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 355,
+        "processed_frames": 10,
+        "pedestrian_observations": 191,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 356,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 357,
+        "processed_frames": 10,
+        "pedestrian_observations": 153,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 358,
+        "processed_frames": 10,
+        "pedestrian_observations": 174,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 359,
+        "processed_frames": 10,
+        "pedestrian_observations": 178,
+        "vehicle_observations": 8
+      },
+      {
+        "second": 360,
+        "processed_frames": 10,
+        "pedestrian_observations": 138,
+        "vehicle_observations": 14
+      },
+      {
+        "second": 361,
+        "processed_frames": 10,
+        "pedestrian_observations": 106,
+        "vehicle_observations": 16
+      },
+      {
+        "second": 362,
+        "processed_frames": 10,
+        "pedestrian_observations": 85,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 363,
+        "processed_frames": 10,
+        "pedestrian_observations": 59,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 364,
+        "processed_frames": 10,
+        "pedestrian_observations": 53,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 365,
+        "processed_frames": 10,
+        "pedestrian_observations": 60,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 366,
+        "processed_frames": 10,
+        "pedestrian_observations": 68,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 367,
+        "processed_frames": 9,
+        "pedestrian_observations": 57,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 368,
+        "processed_frames": 10,
+        "pedestrian_observations": 63,
+        "vehicle_observations": 13
+      },
+      {
+        "second": 369,
+        "processed_frames": 10,
+        "pedestrian_observations": 83,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 370,
+        "processed_frames": 10,
+        "pedestrian_observations": 102,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 371,
+        "processed_frames": 10,
+        "pedestrian_observations": 107,
+        "vehicle_observations": 4
+      },
+      {
+        "second": 372,
+        "processed_frames": 10,
+        "pedestrian_observations": 131,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 373,
+        "processed_frames": 10,
+        "pedestrian_observations": 141,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 374,
+        "processed_frames": 10,
+        "pedestrian_observations": 123,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 375,
+        "processed_frames": 10,
+        "pedestrian_observations": 145,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 376,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 377,
+        "processed_frames": 10,
+        "pedestrian_observations": 127,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 378,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 379,
+        "processed_frames": 10,
+        "pedestrian_observations": 154,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 380,
+        "processed_frames": 10,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 381,
+        "processed_frames": 10,
+        "pedestrian_observations": 142,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 382,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 383,
+        "processed_frames": 11,
+        "pedestrian_observations": 112,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 384,
+        "processed_frames": 10,
+        "pedestrian_observations": 147,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 385,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 386,
+        "processed_frames": 10,
+        "pedestrian_observations": 124,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 387,
+        "processed_frames": 10,
+        "pedestrian_observations": 166,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 388,
+        "processed_frames": 10,
+        "pedestrian_observations": 153,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 389,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 390,
+        "processed_frames": 10,
+        "pedestrian_observations": 147,
+        "vehicle_observations": 8
+      },
+      {
+        "second": 391,
+        "processed_frames": 10,
+        "pedestrian_observations": 170,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 392,
+        "processed_frames": 10,
+        "pedestrian_observations": 181,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 393,
+        "processed_frames": 10,
+        "pedestrian_observations": 175,
+        "vehicle_observations": 14
+      },
+      {
+        "second": 394,
+        "processed_frames": 10,
+        "pedestrian_observations": 202,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 395,
+        "processed_frames": 10,
+        "pedestrian_observations": 195,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 396,
+        "processed_frames": 10,
+        "pedestrian_observations": 176,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 397,
+        "processed_frames": 10,
+        "pedestrian_observations": 195,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 398,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 21
+      },
+      {
+        "second": 399,
+        "processed_frames": 10,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 400,
+        "processed_frames": 9,
+        "pedestrian_observations": 139,
+        "vehicle_observations": 18
+      },
+      {
+        "second": 401,
+        "processed_frames": 10,
+        "pedestrian_observations": 122,
+        "vehicle_observations": 16
+      },
+      {
+        "second": 402,
+        "processed_frames": 10,
+        "pedestrian_observations": 187,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 403,
+        "processed_frames": 10,
+        "pedestrian_observations": 165,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 404,
+        "processed_frames": 10,
+        "pedestrian_observations": 157,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 405,
+        "processed_frames": 10,
+        "pedestrian_observations": 161,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 406,
+        "processed_frames": 10,
+        "pedestrian_observations": 179,
+        "vehicle_observations": 14
+      },
+      {
+        "second": 407,
+        "processed_frames": 10,
+        "pedestrian_observations": 187,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 408,
+        "processed_frames": 10,
+        "pedestrian_observations": 178,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 409,
+        "processed_frames": 10,
+        "pedestrian_observations": 213,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 410,
+        "processed_frames": 10,
+        "pedestrian_observations": 227,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 411,
+        "processed_frames": 10,
+        "pedestrian_observations": 240,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 412,
+        "processed_frames": 10,
+        "pedestrian_observations": 286,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 413,
+        "processed_frames": 10,
+        "pedestrian_observations": 354,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 414,
+        "processed_frames": 10,
+        "pedestrian_observations": 371,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 415,
+        "processed_frames": 10,
+        "pedestrian_observations": 348,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 416,
+        "processed_frames": 10,
+        "pedestrian_observations": 335,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 417,
+        "processed_frames": 11,
+        "pedestrian_observations": 343,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 418,
+        "processed_frames": 10,
+        "pedestrian_observations": 306,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 419,
+        "processed_frames": 10,
+        "pedestrian_observations": 301,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 420,
+        "processed_frames": 10,
+        "pedestrian_observations": 276,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 421,
+        "processed_frames": 10,
+        "pedestrian_observations": 239,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 422,
+        "processed_frames": 10,
+        "pedestrian_observations": 196,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 423,
+        "processed_frames": 10,
+        "pedestrian_observations": 179,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 424,
+        "processed_frames": 10,
+        "pedestrian_observations": 234,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 425,
+        "processed_frames": 10,
+        "pedestrian_observations": 225,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 426,
+        "processed_frames": 10,
+        "pedestrian_observations": 200,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 427,
+        "processed_frames": 10,
+        "pedestrian_observations": 187,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 428,
+        "processed_frames": 10,
+        "pedestrian_observations": 164,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 429,
+        "processed_frames": 10,
+        "pedestrian_observations": 162,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 430,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 18
+      },
+      {
+        "second": 431,
+        "processed_frames": 10,
+        "pedestrian_observations": 109,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 432,
+        "processed_frames": 10,
+        "pedestrian_observations": 112,
+        "vehicle_observations": 25
+      },
+      {
+        "second": 433,
+        "processed_frames": 9,
+        "pedestrian_observations": 104,
+        "vehicle_observations": 30
+      },
+      {
+        "second": 434,
+        "processed_frames": 10,
+        "pedestrian_observations": 118,
+        "vehicle_observations": 21
+      },
+      {
+        "second": 435,
+        "processed_frames": 10,
+        "pedestrian_observations": 119,
+        "vehicle_observations": 17
+      },
+      {
+        "second": 436,
+        "processed_frames": 10,
+        "pedestrian_observations": 142,
+        "vehicle_observations": 16
+      },
+      {
+        "second": 437,
+        "processed_frames": 10,
+        "pedestrian_observations": 109,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 438,
+        "processed_frames": 10,
+        "pedestrian_observations": 109,
+        "vehicle_observations": 15
+      },
+      {
+        "second": 439,
+        "processed_frames": 10,
+        "pedestrian_observations": 122,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 440,
+        "processed_frames": 10,
+        "pedestrian_observations": 139,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 441,
+        "processed_frames": 10,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 16
+      },
+      {
+        "second": 442,
+        "processed_frames": 10,
+        "pedestrian_observations": 126,
+        "vehicle_observations": 26
+      },
+      {
+        "second": 443,
+        "processed_frames": 10,
+        "pedestrian_observations": 172,
+        "vehicle_observations": 21
+      },
+      {
+        "second": 444,
+        "processed_frames": 10,
+        "pedestrian_observations": 207,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 445,
+        "processed_frames": 10,
+        "pedestrian_observations": 185,
+        "vehicle_observations": 29
+      },
+      {
+        "second": 446,
+        "processed_frames": 10,
+        "pedestrian_observations": 190,
+        "vehicle_observations": 18
+      },
+      {
+        "second": 447,
+        "processed_frames": 10,
+        "pedestrian_observations": 231,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 448,
+        "processed_frames": 10,
+        "pedestrian_observations": 223,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 449,
+        "processed_frames": 10,
+        "pedestrian_observations": 232,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 450,
+        "processed_frames": 11,
+        "pedestrian_observations": 252,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 451,
+        "processed_frames": 10,
+        "pedestrian_observations": 208,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 452,
+        "processed_frames": 10,
+        "pedestrian_observations": 208,
+        "vehicle_observations": 27
+      },
+      {
+        "second": 453,
+        "processed_frames": 10,
+        "pedestrian_observations": 210,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 454,
+        "processed_frames": 10,
+        "pedestrian_observations": 241,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 455,
+        "processed_frames": 10,
+        "pedestrian_observations": 263,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 456,
+        "processed_frames": 10,
+        "pedestrian_observations": 259,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 457,
+        "processed_frames": 10,
+        "pedestrian_observations": 248,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 458,
+        "processed_frames": 10,
+        "pedestrian_observations": 243,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 459,
+        "processed_frames": 10,
+        "pedestrian_observations": 240,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 460,
+        "processed_frames": 10,
+        "pedestrian_observations": 227,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 461,
+        "processed_frames": 10,
+        "pedestrian_observations": 217,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 462,
+        "processed_frames": 10,
+        "pedestrian_observations": 202,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 463,
+        "processed_frames": 10,
+        "pedestrian_observations": 205,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 464,
+        "processed_frames": 10,
+        "pedestrian_observations": 240,
+        "vehicle_observations": 5
+      },
+      {
+        "second": 465,
+        "processed_frames": 10,
+        "pedestrian_observations": 252,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 466,
+        "processed_frames": 10,
+        "pedestrian_observations": 240,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 467,
+        "processed_frames": 9,
+        "pedestrian_observations": 193,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 468,
+        "processed_frames": 10,
+        "pedestrian_observations": 228,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 469,
+        "processed_frames": 10,
+        "pedestrian_observations": 231,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 470,
+        "processed_frames": 10,
+        "pedestrian_observations": 218,
+        "vehicle_observations": 8
+      },
+      {
+        "second": 471,
+        "processed_frames": 10,
+        "pedestrian_observations": 233,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 472,
+        "processed_frames": 10,
+        "pedestrian_observations": 223,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 473,
+        "processed_frames": 10,
+        "pedestrian_observations": 215,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 474,
+        "processed_frames": 10,
+        "pedestrian_observations": 171,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 475,
+        "processed_frames": 10,
+        "pedestrian_observations": 191,
+        "vehicle_observations": 6
+      },
+      {
+        "second": 476,
+        "processed_frames": 10,
+        "pedestrian_observations": 196,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 477,
+        "processed_frames": 10,
+        "pedestrian_observations": 180,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 478,
+        "processed_frames": 10,
+        "pedestrian_observations": 137,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 479,
+        "processed_frames": 10,
+        "pedestrian_observations": 144,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 480,
+        "processed_frames": 10,
+        "pedestrian_observations": 168,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 481,
+        "processed_frames": 10,
+        "pedestrian_observations": 165,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 482,
+        "processed_frames": 10,
+        "pedestrian_observations": 203,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 483,
+        "processed_frames": 11,
+        "pedestrian_observations": 238,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 484,
+        "processed_frames": 10,
+        "pedestrian_observations": 197,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 485,
+        "processed_frames": 10,
+        "pedestrian_observations": 191,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 486,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 487,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 488,
+        "processed_frames": 10,
+        "pedestrian_observations": 145,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 489,
+        "processed_frames": 10,
+        "pedestrian_observations": 149,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 490,
+        "processed_frames": 10,
+        "pedestrian_observations": 178,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 491,
+        "processed_frames": 10,
+        "pedestrian_observations": 187,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 492,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 493,
+        "processed_frames": 10,
+        "pedestrian_observations": 118,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 494,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 495,
+        "processed_frames": 10,
+        "pedestrian_observations": 131,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 496,
+        "processed_frames": 10,
+        "pedestrian_observations": 95,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 497,
+        "processed_frames": 10,
+        "pedestrian_observations": 115,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 498,
+        "processed_frames": 10,
+        "pedestrian_observations": 121,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 499,
+        "processed_frames": 10,
+        "pedestrian_observations": 92,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 500,
+        "processed_frames": 9,
+        "pedestrian_observations": 95,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 501,
+        "processed_frames": 10,
+        "pedestrian_observations": 104,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 502,
+        "processed_frames": 10,
+        "pedestrian_observations": 117,
+        "vehicle_observations": 6
+      },
+      {
+        "second": 503,
+        "processed_frames": 10,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 504,
+        "processed_frames": 10,
+        "pedestrian_observations": 160,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 505,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 506,
+        "processed_frames": 10,
+        "pedestrian_observations": 139,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 507,
+        "processed_frames": 10,
+        "pedestrian_observations": 164,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 508,
+        "processed_frames": 10,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 509,
+        "processed_frames": 10,
+        "pedestrian_observations": 165,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 510,
+        "processed_frames": 10,
+        "pedestrian_observations": 160,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 511,
+        "processed_frames": 10,
+        "pedestrian_observations": 176,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 512,
+        "processed_frames": 10,
+        "pedestrian_observations": 172,
+        "vehicle_observations": 7
+      },
+      {
+        "second": 513,
+        "processed_frames": 10,
+        "pedestrian_observations": 158,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 514,
+        "processed_frames": 10,
+        "pedestrian_observations": 154,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 515,
+        "processed_frames": 10,
+        "pedestrian_observations": 158,
+        "vehicle_observations": 12
+      },
+      {
+        "second": 516,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 517,
+        "processed_frames": 11,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 518,
+        "processed_frames": 10,
+        "pedestrian_observations": 92,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 519,
+        "processed_frames": 10,
+        "pedestrian_observations": 112,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 520,
+        "processed_frames": 10,
+        "pedestrian_observations": 119,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 521,
+        "processed_frames": 10,
+        "pedestrian_observations": 147,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 522,
+        "processed_frames": 10,
+        "pedestrian_observations": 130,
+        "vehicle_observations": 6
+      },
+      {
+        "second": 523,
+        "processed_frames": 10,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 524,
+        "processed_frames": 10,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 525,
+        "processed_frames": 10,
+        "pedestrian_observations": 138,
+        "vehicle_observations": 18
+      },
+      {
+        "second": 526,
+        "processed_frames": 10,
+        "pedestrian_observations": 135,
+        "vehicle_observations": 19
+      },
+      {
+        "second": 527,
+        "processed_frames": 10,
+        "pedestrian_observations": 120,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 528,
+        "processed_frames": 10,
+        "pedestrian_observations": 120,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 529,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 5
+      },
+      {
+        "second": 530,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 531,
+        "processed_frames": 10,
+        "pedestrian_observations": 187,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 532,
+        "processed_frames": 10,
+        "pedestrian_observations": 200,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 533,
+        "processed_frames": 9,
+        "pedestrian_observations": 173,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 534,
+        "processed_frames": 10,
+        "pedestrian_observations": 206,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 535,
+        "processed_frames": 10,
+        "pedestrian_observations": 195,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 536,
+        "processed_frames": 10,
+        "pedestrian_observations": 174,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 537,
+        "processed_frames": 10,
+        "pedestrian_observations": 161,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 538,
+        "processed_frames": 10,
+        "pedestrian_observations": 177,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 539,
+        "processed_frames": 10,
+        "pedestrian_observations": 173,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 540,
+        "processed_frames": 10,
+        "pedestrian_observations": 172,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 541,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 542,
+        "processed_frames": 10,
+        "pedestrian_observations": 157,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 543,
+        "processed_frames": 10,
+        "pedestrian_observations": 197,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 544,
+        "processed_frames": 10,
+        "pedestrian_observations": 188,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 545,
+        "processed_frames": 10,
+        "pedestrian_observations": 168,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 546,
+        "processed_frames": 10,
+        "pedestrian_observations": 177,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 547,
+        "processed_frames": 10,
+        "pedestrian_observations": 142,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 548,
+        "processed_frames": 10,
+        "pedestrian_observations": 172,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 549,
+        "processed_frames": 10,
+        "pedestrian_observations": 159,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 550,
+        "processed_frames": 11,
+        "pedestrian_observations": 219,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 551,
+        "processed_frames": 10,
+        "pedestrian_observations": 228,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 552,
+        "processed_frames": 10,
+        "pedestrian_observations": 235,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 553,
+        "processed_frames": 10,
+        "pedestrian_observations": 230,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 554,
+        "processed_frames": 10,
+        "pedestrian_observations": 238,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 555,
+        "processed_frames": 10,
+        "pedestrian_observations": 228,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 556,
+        "processed_frames": 10,
+        "pedestrian_observations": 190,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 557,
+        "processed_frames": 10,
+        "pedestrian_observations": 182,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 558,
+        "processed_frames": 10,
+        "pedestrian_observations": 167,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 559,
+        "processed_frames": 10,
+        "pedestrian_observations": 186,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 560,
+        "processed_frames": 10,
+        "pedestrian_observations": 164,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 561,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 562,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 563,
+        "processed_frames": 10,
+        "pedestrian_observations": 123,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 564,
+        "processed_frames": 10,
+        "pedestrian_observations": 121,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 565,
+        "processed_frames": 10,
+        "pedestrian_observations": 92,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 566,
+        "processed_frames": 10,
+        "pedestrian_observations": 97,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 567,
+        "processed_frames": 9,
+        "pedestrian_observations": 86,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 568,
+        "processed_frames": 10,
+        "pedestrian_observations": 105,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 569,
+        "processed_frames": 10,
+        "pedestrian_observations": 128,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 570,
+        "processed_frames": 10,
+        "pedestrian_observations": 131,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 571,
+        "processed_frames": 10,
+        "pedestrian_observations": 129,
+        "vehicle_observations": 13
+      },
+      {
+        "second": 572,
+        "processed_frames": 10,
+        "pedestrian_observations": 99,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 573,
+        "processed_frames": 10,
+        "pedestrian_observations": 112,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 574,
+        "processed_frames": 10,
+        "pedestrian_observations": 125,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 575,
+        "processed_frames": 10,
+        "pedestrian_observations": 129,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 576,
+        "processed_frames": 10,
+        "pedestrian_observations": 132,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 577,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 1
+      },
+      {
+        "second": 578,
+        "processed_frames": 10,
+        "pedestrian_observations": 161,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 579,
+        "processed_frames": 10,
+        "pedestrian_observations": 157,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 580,
+        "processed_frames": 10,
+        "pedestrian_observations": 114,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 581,
+        "processed_frames": 10,
+        "pedestrian_observations": 131,
+        "vehicle_observations": 7
+      },
+      {
+        "second": 582,
+        "processed_frames": 10,
+        "pedestrian_observations": 130,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 583,
+        "processed_frames": 11,
+        "pedestrian_observations": 124,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 584,
+        "processed_frames": 10,
+        "pedestrian_observations": 104,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 585,
+        "processed_frames": 10,
+        "pedestrian_observations": 84,
+        "vehicle_observations": 19
+      },
+      {
+        "second": 586,
+        "processed_frames": 10,
+        "pedestrian_observations": 102,
+        "vehicle_observations": 21
+      },
+      {
+        "second": 587,
+        "processed_frames": 10,
+        "pedestrian_observations": 113,
+        "vehicle_observations": 19
+      },
+      {
+        "second": 588,
+        "processed_frames": 10,
+        "pedestrian_observations": 119,
+        "vehicle_observations": 12
+      },
+      {
+        "second": 589,
+        "processed_frames": 10,
+        "pedestrian_observations": 163,
+        "vehicle_observations": 9
+      },
+      {
+        "second": 590,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 591,
+        "processed_frames": 10,
+        "pedestrian_observations": 168,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 592,
+        "processed_frames": 10,
+        "pedestrian_observations": 175,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 593,
+        "processed_frames": 10,
+        "pedestrian_observations": 202,
+        "vehicle_observations": 7
+      },
+      {
+        "second": 594,
+        "processed_frames": 10,
+        "pedestrian_observations": 193,
+        "vehicle_observations": 13
+      },
+      {
+        "second": 595,
+        "processed_frames": 10,
+        "pedestrian_observations": 197,
+        "vehicle_observations": 22
+      },
+      {
+        "second": 596,
+        "processed_frames": 10,
+        "pedestrian_observations": 230,
+        "vehicle_observations": 20
+      },
+      {
+        "second": 597,
+        "processed_frames": 10,
+        "pedestrian_observations": 201,
+        "vehicle_observations": 15
+      },
+      {
+        "second": 598,
+        "processed_frames": 10,
+        "pedestrian_observations": 206,
+        "vehicle_observations": 12
+      },
+      {
+        "second": 599,
+        "processed_frames": 10,
+        "pedestrian_observations": 219,
+        "vehicle_observations": 8
+      },
+      {
+        "second": 600,
+        "processed_frames": 9,
+        "pedestrian_observations": 178,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 601,
+        "processed_frames": 10,
+        "pedestrian_observations": 201,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 602,
+        "processed_frames": 10,
+        "pedestrian_observations": 208,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 603,
+        "processed_frames": 10,
+        "pedestrian_observations": 214,
+        "vehicle_observations": 4
+      },
+      {
+        "second": 604,
+        "processed_frames": 10,
+        "pedestrian_observations": 211,
+        "vehicle_observations": 12
+      },
+      {
+        "second": 605,
+        "processed_frames": 10,
+        "pedestrian_observations": 210,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 606,
+        "processed_frames": 10,
+        "pedestrian_observations": 222,
+        "vehicle_observations": 15
+      },
+      {
+        "second": 607,
+        "processed_frames": 10,
+        "pedestrian_observations": 214,
+        "vehicle_observations": 14
+      },
+      {
+        "second": 608,
+        "processed_frames": 10,
+        "pedestrian_observations": 205,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 609,
+        "processed_frames": 10,
+        "pedestrian_observations": 208,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 610,
+        "processed_frames": 10,
+        "pedestrian_observations": 205,
+        "vehicle_observations": 3
+      },
+      {
+        "second": 611,
+        "processed_frames": 10,
+        "pedestrian_observations": 207,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 612,
+        "processed_frames": 10,
+        "pedestrian_observations": 216,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 613,
+        "processed_frames": 10,
+        "pedestrian_observations": 223,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 614,
+        "processed_frames": 10,
+        "pedestrian_observations": 204,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 615,
+        "processed_frames": 10,
+        "pedestrian_observations": 200,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 616,
+        "processed_frames": 10,
+        "pedestrian_observations": 186,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 617,
+        "processed_frames": 11,
+        "pedestrian_observations": 240,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 618,
+        "processed_frames": 10,
+        "pedestrian_observations": 191,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 619,
+        "processed_frames": 10,
+        "pedestrian_observations": 169,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 620,
+        "processed_frames": 10,
+        "pedestrian_observations": 229,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 621,
+        "processed_frames": 10,
+        "pedestrian_observations": 204,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 622,
+        "processed_frames": 10,
+        "pedestrian_observations": 202,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 623,
+        "processed_frames": 10,
+        "pedestrian_observations": 182,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 624,
+        "processed_frames": 10,
+        "pedestrian_observations": 198,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 625,
+        "processed_frames": 10,
+        "pedestrian_observations": 177,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 626,
+        "processed_frames": 10,
+        "pedestrian_observations": 165,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 627,
+        "processed_frames": 10,
+        "pedestrian_observations": 166,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 628,
+        "processed_frames": 10,
+        "pedestrian_observations": 124,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 629,
+        "processed_frames": 10,
+        "pedestrian_observations": 130,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 630,
+        "processed_frames": 10,
+        "pedestrian_observations": 154,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 631,
+        "processed_frames": 10,
+        "pedestrian_observations": 153,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 632,
+        "processed_frames": 10,
+        "pedestrian_observations": 132,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 633,
+        "processed_frames": 9,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 634,
+        "processed_frames": 10,
+        "pedestrian_observations": 144,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 635,
+        "processed_frames": 10,
+        "pedestrian_observations": 149,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 636,
+        "processed_frames": 10,
+        "pedestrian_observations": 168,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 637,
+        "processed_frames": 10,
+        "pedestrian_observations": 189,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 638,
+        "processed_frames": 10,
+        "pedestrian_observations": 172,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 639,
+        "processed_frames": 10,
+        "pedestrian_observations": 149,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 640,
+        "processed_frames": 10,
+        "pedestrian_observations": 132,
+        "vehicle_observations": 2
+      },
+      {
+        "second": 641,
+        "processed_frames": 10,
+        "pedestrian_observations": 132,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 642,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 11
+      },
+      {
+        "second": 643,
+        "processed_frames": 10,
+        "pedestrian_observations": 145,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 644,
+        "processed_frames": 10,
+        "pedestrian_observations": 198,
+        "vehicle_observations": 10
+      },
+      {
+        "second": 645,
+        "processed_frames": 10,
+        "pedestrian_observations": 199,
+        "vehicle_observations": 1
+      },
+      {
+        "second": 646,
+        "processed_frames": 10,
+        "pedestrian_observations": 165,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 647,
+        "processed_frames": 10,
+        "pedestrian_observations": 154,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 648,
+        "processed_frames": 10,
+        "pedestrian_observations": 112,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 649,
+        "processed_frames": 10,
+        "pedestrian_observations": 120,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 650,
+        "processed_frames": 11,
+        "pedestrian_observations": 124,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 651,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 652,
+        "processed_frames": 10,
+        "pedestrian_observations": 107,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 653,
+        "processed_frames": 10,
+        "pedestrian_observations": 118,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 654,
+        "processed_frames": 10,
+        "pedestrian_observations": 109,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 655,
+        "processed_frames": 10,
+        "pedestrian_observations": 126,
+        "vehicle_observations": 0
+      },
+      {
+        "second": 656,
+        "processed_frames": 7,
+        "pedestrian_observations": 76,
+        "vehicle_observations": 0
+      }
+    ],
+    "line_passes": [
+      {
+        "line_id": "line_1796267685429_0",
+        "line_name": "Washington vehicle gate",
+        "class_name": "vehicle",
+        "direction": "negative_to_positive",
+        "image_direction": "bottom to top",
+        "passes": 19,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1796267685429_0",
+        "line_name": "Washington vehicle gate",
+        "class_name": "vehicle",
+        "direction": "positive_to_negative",
+        "image_direction": "top to bottom",
+        "passes": 39,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210451634",
+        "line_name": "bottom enter",
+        "class_name": "pedestrian",
+        "direction": "negative_to_positive",
+        "image_direction": "top to bottom",
+        "passes": 10,
+        "at_frame_edge": true
+      },
+      {
+        "line_id": "line_1797210451634",
+        "line_name": "bottom enter",
+        "class_name": "pedestrian",
+        "direction": "positive_to_negative",
+        "image_direction": "bottom to top",
+        "passes": 1,
+        "at_frame_edge": true
+      },
+      {
+        "line_id": "line_1797210431347",
+        "line_name": "left enter",
+        "class_name": "any",
+        "direction": "any",
+        "image_direction": "any",
+        "passes": 0,
+        "at_frame_edge": true
+      },
+      {
+        "line_id": "line_1796267716872_1",
+        "line_name": "main crosswalk",
+        "class_name": "pedestrian",
+        "direction": "negative_to_positive",
+        "image_direction": "right to left",
+        "passes": 35,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1796267716872_1",
+        "line_name": "main crosswalk",
+        "class_name": "pedestrian",
+        "direction": "positive_to_negative",
+        "image_direction": "left to right",
+        "passes": 53,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210436854",
+        "line_name": "right enter",
+        "class_name": "any",
+        "direction": "any",
+        "image_direction": "any",
+        "passes": 0,
+        "at_frame_edge": true
+      },
+      {
+        "line_id": "line_1797210444712",
+        "line_name": "top enter",
+        "class_name": "pedestrian",
+        "direction": "positive_to_negative",
+        "image_direction": "bottom to top",
+        "passes": 1,
+        "at_frame_edge": true
+      }
+    ],
+    "analysis_lines": [
+      {
+        "line_id": "line_1796267685429_0",
+        "name": "Washington Road",
+        "class_name": "vehicle",
+        "image_direction": "bottom to top",
+        "passes": 19
+      },
+      {
+        "line_id": "line_1796267685429_0",
+        "name": "Washington Road",
+        "class_name": "vehicle",
+        "image_direction": "top to bottom",
+        "passes": 39
+      },
+      {
+        "line_id": "line_1796267716872_1",
+        "name": "Main crosswalk",
+        "class_name": "pedestrian",
+        "image_direction": "right to left",
+        "passes": 35
+      },
+      {
+        "line_id": "line_1796267716872_1",
+        "name": "Main crosswalk",
+        "class_name": "pedestrian",
+        "image_direction": "left to right",
+        "passes": 53
+      }
+    ],
+    "crosswalk_use": {
+      "available": true,
+      "line_ids": [
+        "line_1796267716872_1"
+      ],
+      "marked": 43,
+      "outside_marked": 43,
+      "uncertain": 2,
+      "eligible_passes": 88,
+      "classified_passes": 86,
+      "marked_fraction_of_classified": 0.5,
+      "edge_margin_pixels": 5.0,
+      "definition": "Observed pedestrian passes of the study line, classified by where the track met the line. Passes near a crosswalk edge or off the mapped roadway are uncertain. This covers only the roadway section the line spans, and passes are not unique people or verified complete crossings.",
+      "study_lines": [
+        {
+          "id": "line_1796267716872_1",
+          "points": [
+            [
+              859,
+              266
+            ],
+            [
+              887,
+              847
+            ]
+          ]
+        }
+      ]
+    },
+    "line_event_definition": "A pass is one track observed clearly on one side of the line and then the other, with no gap over 1.0 s. Positions within 2 px of the line are treated as undecided, and repeat passes within 1 s are ignored. Passes are not unique people, vehicles, or trips.",
+    "recording": {
+      "start_utc": "2026-11-17T16:59:01Z",
+      "display_time_zone": "America/New_York",
+      "source": "Original file creation_time plus the 50 s trim",
+      "camera_clock_verified": false
+    },
+    "media": {
+      "available": true,
+      "video": "tracking.mp4",
+      "poster": "poster.jpg",
+      "message": "Green boxes are pedestrians and blue boxes are vehicles. Trails show recent positions.",
+      "scene": "scene.jpg"
+    }
+  },
+  "geometry": {
+    "available": true,
+    "areas": [
+      {
+        "id": "area_1796014475714_2",
+        "label": "building 3",
+        "kind": "building",
+        "polygon": [
+          [
+            1541,
+            235
+          ],
+          [
+            1601,
+            233
+          ],
+          [
+            1602,
+            324
+          ],
+          [
+            1547,
+            327
+          ],
+          [
+            1543,
+            235
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014481833_3",
+        "label": "building 4",
+        "kind": "building",
+        "polygon": [
+          [
+            1753,
+            227
+          ],
+          [
+            1810,
+            224
+          ],
+          [
+            1812,
+            318
+          ],
+          [
+            1755,
+            319
+          ],
+          [
+            1752,
+            225
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014488690_4",
+        "label": "building 5",
+        "kind": "building",
+        "polygon": [
+          [
+            1552,
+            415
+          ],
+          [
+            1559,
+            643
+          ],
+          [
+            1618,
+            643
+          ],
+          [
+            1611,
+            418
+          ],
+          [
+            1553,
+            413
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014495578_5",
+        "label": "building 6",
+        "kind": "building",
+        "polygon": [
+          [
+            1562,
+            728
+          ],
+          [
+            1567,
+            826
+          ],
+          [
+            1628,
+            824
+          ],
+          [
+            1622,
+            724
+          ],
+          [
+            1561,
+            725
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014503386_6",
+        "label": "building 7",
+        "kind": "building",
+        "polygon": [
+          [
+            1769,
+            720
+          ],
+          [
+            1831,
+            720
+          ],
+          [
+            1838,
+            813
+          ],
+          [
+            1779,
+            813
+          ],
+          [
+            1772,
+            722
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014511525_7",
+        "label": "building 8",
+        "kind": "building",
+        "polygon": [
+          [
+            1668,
+            435
+          ],
+          [
+            1705,
+            436
+          ],
+          [
+            1705,
+            473
+          ],
+          [
+            1667,
+            473
+          ],
+          [
+            1667,
+            434
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014517694_8",
+        "label": "building 9",
+        "kind": "building",
+        "polygon": [
+          [
+            1669,
+            571
+          ],
+          [
+            1710,
+            569
+          ],
+          [
+            1710,
+            604
+          ],
+          [
+            1674,
+            605
+          ],
+          [
+            1671,
+            573
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014524102_9",
+        "label": "building 10",
+        "kind": "building",
+        "polygon": [
+          [
+            1682,
+            757
+          ],
+          [
+            1721,
+            756
+          ],
+          [
+            1723,
+            793
+          ],
+          [
+            1683,
+            797
+          ],
+          [
+            1683,
+            763
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014531641_10",
+        "label": "building 11",
+        "kind": "building",
+        "polygon": [
+          [
+            1660,
+            316
+          ],
+          [
+            1694,
+            316
+          ],
+          [
+            1692,
+            279
+          ],
+          [
+            1657,
+            281
+          ],
+          [
+            1657,
+            317
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014540663_11",
+        "label": "building 12",
+        "kind": "building",
+        "polygon": [
+          [
+            1114,
+            256
+          ],
+          [
+            1295,
+            240
+          ],
+          [
+            1284,
+            11
+          ],
+          [
+            1110,
+            252
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014547469_12",
+        "label": "building 13",
+        "kind": "building",
+        "polygon": [
+          [
+            1270,
+            837
+          ],
+          [
+            1319,
+            838
+          ],
+          [
+            1320,
+            921
+          ],
+          [
+            1274,
+            920
+          ],
+          [
+            1269,
+            839
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014571371_13",
+        "label": "building 14",
+        "kind": "building",
+        "polygon": [
+          [
+            1384,
+            46
+          ],
+          [
+            1915,
+            20
+          ],
+          [
+            1917,
+            4
+          ],
+          [
+            1381,
+            3
+          ],
+          [
+            1382,
+            47
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014587349_14",
+        "label": "building 15",
+        "kind": "building",
+        "polygon": [
+          [
+            430,
+            558
+          ],
+          [
+            400,
+            563
+          ],
+          [
+            384,
+            596
+          ],
+          [
+            390,
+            630
+          ],
+          [
+            415,
+            651
+          ],
+          [
+            448,
+            651
+          ],
+          [
+            466,
+            639
+          ],
+          [
+            478,
+            608
+          ],
+          [
+            474,
+            581
+          ],
+          [
+            452,
+            565
+          ],
+          [
+            430,
+            559
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014643378_16",
+        "label": "occlusion 17",
+        "kind": "occlusion",
+        "polygon": [
+          [
+            496,
+            103
+          ],
+          [
+            587,
+            133
+          ],
+          [
+            587,
+            202
+          ],
+          [
+            634,
+            205
+          ],
+          [
+            658,
+            147
+          ],
+          [
+            700,
+            152
+          ],
+          [
+            740,
+            155
+          ],
+          [
+            772,
+            196
+          ],
+          [
+            811,
+            201
+          ],
+          [
+            833,
+            134
+          ],
+          [
+            799,
+            97
+          ],
+          [
+            837,
+            93
+          ],
+          [
+            869,
+            75
+          ],
+          [
+            831,
+            24
+          ],
+          [
+            773,
+            60
+          ],
+          [
+            757,
+            28
+          ],
+          [
+            765,
+            2
+          ],
+          [
+            518,
+            4
+          ],
+          [
+            542,
+            28
+          ],
+          [
+            476,
+            55
+          ],
+          [
+            496,
+            101
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014662443_17",
+        "label": "building 18",
+        "kind": "building",
+        "polygon": [
+          [
+            1137,
+            617
+          ],
+          [
+            1167,
+            615
+          ],
+          [
+            1169,
+            650
+          ],
+          [
+            1140,
+            650
+          ],
+          [
+            1140,
+            623
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014667981_18",
+        "label": "building 19",
+        "kind": "building",
+        "polygon": [
+          [
+            1128,
+            450
+          ],
+          [
+            1128,
+            483
+          ],
+          [
+            1168,
+            483
+          ],
+          [
+            1166,
+            447
+          ],
+          [
+            1128,
+            448
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014698939_17",
+        "label": "building 18",
+        "kind": "building",
+        "polygon": [
+          [
+            217,
+            838
+          ],
+          [
+            473,
+            886
+          ],
+          [
+            480,
+            1077
+          ],
+          [
+            3,
+            1076
+          ],
+          [
+            0,
+            922
+          ],
+          [
+            217,
+            838
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014710180_18",
+        "label": "building 19",
+        "kind": "building",
+        "polygon": [
+          [
+            0,
+            340
+          ],
+          [
+            281,
+            388
+          ],
+          [
+            414,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            340
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014720338_19",
+        "label": "building 20",
+        "kind": "building",
+        "polygon": [
+          [
+            474,
+            887
+          ],
+          [
+            695,
+            858
+          ],
+          [
+            701,
+            1076
+          ],
+          [
+            482,
+            1077
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014755765_19",
+        "label": "roadway 20",
+        "kind": "road",
+        "polygon": [
+          [
+            764,
+            1078
+          ],
+          [
+            1017,
+            1077
+          ],
+          [
+            974,
+            0
+          ],
+          [
+            722,
+            3
+          ],
+          [
+            761,
+            1073
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014775115_20",
+        "label": "building 21",
+        "kind": "building",
+        "polygon": [
+          [
+            1125,
+            838
+          ],
+          [
+            1148,
+            836
+          ],
+          [
+            1141,
+            1027
+          ],
+          [
+            1104,
+            1023
+          ],
+          [
+            1122,
+            838
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014780752_21",
+        "label": "building 22",
+        "kind": "building",
+        "polygon": [
+          [
+            1272,
+            920
+          ],
+          [
+            1270,
+            1077
+          ],
+          [
+            1333,
+            1076
+          ],
+          [
+            1322,
+            925
+          ]
+        ]
+      },
+      {
+        "id": "area_1796014792345_22",
+        "label": "building 23",
+        "kind": "building",
+        "polygon": [
+          [
+            1159,
+            1045
+          ],
+          [
+            1202,
+            1042
+          ],
+          [
+            1208,
+            1077
+          ],
+          [
+            1165,
+            1077
+          ],
+          [
+            1158,
+            1048
+          ]
+        ]
+      },
+      {
+        "id": "area_1796154116378_23",
+        "label": "intersection 24",
+        "kind": "intersection",
+        "polygon": [
+          [
+            747,
+            272
+          ],
+          [
+            981,
+            253
+          ],
+          [
+            1000,
+            817
+          ],
+          [
+            750,
+            830
+          ],
+          [
+            734,
+            275
+          ]
+        ]
+      },
+      {
+        "id": "area_1796154138482_24",
+        "label": "crossing 25",
+        "kind": "crossing",
+        "polygon": [
+          [
+            734,
+            480
+          ],
+          [
+            997,
+            471
+          ],
+          [
+            1006,
+            631
+          ],
+          [
+            744,
+            644
+          ],
+          [
+            731,
+            477
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "id": "line_1796267685429_0",
+        "label": "Washington vehicle gate",
+        "kind": "vehicle_line",
+        "points": [
+          [
+            998,
+            550
+          ],
+          [
+            739,
+            571
+          ]
+        ]
+      },
+      {
+        "id": "line_1796267716872_1",
+        "label": "main crosswalk",
+        "kind": "pedestrian_line",
+        "points": [
+          [
+            859,
+            266
+          ],
+          [
+            887,
+            847
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210431347",
+        "name": "left enter",
+        "label": "left enter",
+        "points": [
+          [
+            4,
+            350
+          ],
+          [
+            19,
+            911
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210436854",
+        "name": "right enter",
+        "label": "right enter",
+        "points": [
+          [
+            1916,
+            25
+          ],
+          [
+            1908,
+            1062
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210444712",
+        "name": "top enter",
+        "label": "top enter",
+        "points": [
+          [
+            413,
+            6
+          ],
+          [
+            1291,
+            10
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210451634",
+        "name": "bottom enter",
+        "label": "bottom enter",
+        "points": [
+          [
+            704,
+            1066
+          ],
+          [
+            1337,
+            1070
+          ]
+        ]
+      }
+    ],
+    "metrics": {
+      "format": "campusflow_geometry_summary_v1",
+      "intersection_cooccupancy": [
+        {
+          "area_id": "area_1796154116378_23",
+          "area_name": "intersection 24",
+          "eligible_processed_frames": 6568,
+          "cooccupancy_frames": 145,
+          "cooccupancy_fraction": 0.02207673568818514,
+          "episodes": [
+            {
+              "start_frame": 1002,
+              "end_frame": 1009,
+              "start_seconds": 100.2001,
+              "end_seconds": 100.9008,
+              "duration_seconds": 0.801
+            },
+            {
+              "start_frame": 1015,
+              "end_frame": 1019,
+              "start_seconds": 101.5014,
+              "end_seconds": 101.9018,
+              "duration_seconds": 0.5
+            },
+            {
+              "start_frame": 1717,
+              "end_frame": 1721,
+              "start_seconds": 171.704867,
+              "end_seconds": 172.105267,
+              "duration_seconds": 0.5
+            },
+            {
+              "start_frame": 1727,
+              "end_frame": 1732,
+              "start_seconds": 172.705867,
+              "end_seconds": 173.206367,
+              "duration_seconds": 0.6
+            },
+            {
+              "start_frame": 2209,
+              "end_frame": 2215,
+              "start_seconds": 220.887333,
+              "end_seconds": 221.487933,
+              "duration_seconds": 0.701
+            },
+            {
+              "start_frame": 2812,
+              "end_frame": 2814,
+              "start_seconds": 281.214267,
+              "end_seconds": 281.414467,
+              "duration_seconds": 0.3
+            },
+            {
+              "start_frame": 2995,
+              "end_frame": 3000,
+              "start_seconds": 299.4992,
+              "end_seconds": 299.9997,
+              "duration_seconds": 0.601
+            },
+            {
+              "start_frame": 3248,
+              "end_frame": 3251,
+              "start_seconds": 324.791133,
+              "end_seconds": 325.091433,
+              "duration_seconds": 0.4
+            },
+            {
+              "start_frame": 3254,
+              "end_frame": 3259,
+              "start_seconds": 325.391733,
+              "end_seconds": 325.892233,
+              "duration_seconds": 0.6
+            },
+            {
+              "start_frame": 3949,
+              "end_frame": 3957,
+              "start_seconds": 394.8945,
+              "end_seconds": 395.6953,
+              "duration_seconds": 0.901
+            },
+            {
+              "start_frame": 3968,
+              "end_frame": 3970,
+              "start_seconds": 396.7964,
+              "end_seconds": 396.9966,
+              "duration_seconds": 0.3
+            },
+            {
+              "start_frame": 3972,
+              "end_frame": 3975,
+              "start_seconds": 397.1968,
+              "end_seconds": 397.4971,
+              "duration_seconds": 0.4
+            },
+            {
+              "start_frame": 4562,
+              "end_frame": 4571,
+              "start_seconds": 456.189067,
+              "end_seconds": 457.089967,
+              "duration_seconds": 1.001
+            },
+            {
+              "start_frame": 4573,
+              "end_frame": 4583,
+              "start_seconds": 457.290167,
+              "end_seconds": 458.291167,
+              "duration_seconds": 1.101
+            },
+            {
+              "start_frame": 4706,
+              "end_frame": 4707,
+              "start_seconds": 470.603467,
+              "end_seconds": 470.703567,
+              "duration_seconds": 0.2
+            },
+            {
+              "start_frame": 4709,
+              "end_frame": 4714,
+              "start_seconds": 470.903767,
+              "end_seconds": 471.404267,
+              "duration_seconds": 0.6
+            },
+            {
+              "start_frame": 4716,
+              "end_frame": 4717,
+              "start_seconds": 471.604467,
+              "end_seconds": 471.704567,
+              "duration_seconds": 0.2
+            },
+            {
+              "start_frame": 4719,
+              "end_frame": 4719,
+              "start_seconds": 471.904767,
+              "end_seconds": 471.904767,
+              "duration_seconds": 0.1
+            },
+            {
+              "start_frame": 4722,
+              "end_frame": 4729,
+              "start_seconds": 472.205067,
+              "end_seconds": 472.905767,
+              "duration_seconds": 0.801
+            },
+            {
+              "start_frame": 4993,
+              "end_frame": 4994,
+              "start_seconds": 499.2988,
+              "end_seconds": 499.3989,
+              "duration_seconds": 0.2
+            },
+            {
+              "start_frame": 4999,
+              "end_frame": 5000,
+              "start_seconds": 499.8994,
+              "end_seconds": 499.9995,
+              "duration_seconds": 0.2
+            },
+            {
+              "start_frame": 5266,
+              "end_frame": 5266,
+              "start_seconds": 526.592733,
+              "end_seconds": 526.592733,
+              "duration_seconds": 0.1
+            },
+            {
+              "start_frame": 5279,
+              "end_frame": 5279,
+              "start_seconds": 527.894033,
+              "end_seconds": 527.894033,
+              "duration_seconds": 0.1
+            },
+            {
+              "start_frame": 5281,
+              "end_frame": 5283,
+              "start_seconds": 528.094233,
+              "end_seconds": 528.294433,
+              "duration_seconds": 0.3
+            },
+            {
+              "start_frame": 5961,
+              "end_frame": 5966,
+              "start_seconds": 596.0955,
+              "end_seconds": 596.596,
+              "duration_seconds": 0.6
+            },
+            {
+              "start_frame": 5968,
+              "end_frame": 5972,
+              "start_seconds": 596.7962,
+              "end_seconds": 597.1966,
+              "duration_seconds": 0.5
+            },
+            {
+              "start_frame": 6077,
+              "end_frame": 6079,
+              "start_seconds": 607.7071,
+              "end_seconds": 607.9073,
+              "duration_seconds": 0.3
+            },
+            {
+              "start_frame": 6081,
+              "end_frame": 6082,
+              "start_seconds": 608.1075,
+              "end_seconds": 608.2076,
+              "duration_seconds": 0.2
+            },
+            {
+              "start_frame": 6084,
+              "end_frame": 6091,
+              "start_seconds": 608.4078,
+              "end_seconds": 609.1085,
+              "duration_seconds": 0.801
+            },
+            {
+              "start_frame": 6435,
+              "end_frame": 6440,
+              "start_seconds": 643.509533,
+              "end_seconds": 644.010033,
+              "duration_seconds": 0.6
+            }
+          ],
+          "episode_count": 30,
+          "definition": "At least one observed pedestrian and one observed vehicle inside this intersection polygon in the same processed frame. This is co-occupancy, not a conflict or safety measure."
+        }
+      ],
+      "marked_crosswalk_use": {
+        "available": true,
+        "line_ids": [
+          "line_1796267716872_1"
+        ],
+        "marked": 43,
+        "outside_marked": 43,
+        "uncertain": 2,
+        "eligible_passes": 88,
+        "classified_passes": 86,
+        "marked_fraction_of_classified": 0.5,
+        "edge_margin_pixels": 5.0,
+        "definition": "Observed pedestrian passes of the study line, classified by where the track met the line. Passes near a crosswalk edge or off the mapped roadway are uncertain. This covers only the roadway section the line spans, and passes are not unique people or verified complete crossings."
+      }
+    }
+  },
+  "evaluation": {
+    "frames_checked": 12,
+    "iou_threshold": 0.5,
+    "metrics": {
+      "pedestrian": {
+        "tp": 125,
+        "fp": 60,
+        "fn": 158,
+        "precision": 0.6756756756756757,
+        "recall": 0.4416961130742049,
+        "f1": 0.5341880341880342
+      },
+      "vehicle": {
+        "tp": 10,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1": 0.9523809523809523
+      }
+    },
+    "note": "Observed tracked boxes in reviewed frames only. This does not validate track identity, line passes, or co-occupancy. Review started from model suggestions that were then corrected by hand."
+  },
+  "provenance": {
+    "model_sha256": "556c676c5404d53c13dc56f4bc7dd450ebc42e1d655c1bcf8ad1cc760a66ac48",
+    "model_architecture": "YOLO11s",
+    "input_video_sha256": "b970f018cacd4092fbf941afc7295afef33458b1c1748c820763138599f82e02",
+    "run_code_sha256": "3eb0f9adbb0abdc5022ecf665c49425e393ec540520897b5b107baf6b8867341",
+    "run_name": "mccosh_full_run",
+    "tracks_sha256": "98fe96da2afd1828d7b6313b661f4cb61a36f44184e68c9fba9faf48efd2ef1c",
+    "metric_code_sha256": "13aff9921363006e5753b9f6ca328678536e526bcd31c38dc30d83c564dea02f",
+    "geometry_scene_id": "mccosh_walk_washington_01"
+  },
+  "limitations": [
+    "These are observations within one processed clip, not counts of all trips or typical daily demand.",
+    "There may be missed detections or fragmented trajectories. Treat these results as an analysis of broad movement patterns, not individual counts.",
+    "A line pass is not independently manually validated and does not establish safety, conflict, or collision risk."
+  ]
+}

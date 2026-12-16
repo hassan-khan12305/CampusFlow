@@ -1,0 +1,22 @@
+{
+  "format": "campusflow_deployment_model_v1",
+  "checkpoint": "campusflow_final.pt",
+  "checkpoint_sha256": "556c676c5404d53c13dc56f4bc7dd450ebc42e1d655c1bcf8ad1cc760a66ac48",
+  "architecture": "YOLO11s",
+  "classes": {
+    "0": "pedestrian",
+    "1": "cycle",
+    "2": "vehicle"
+  },
+  "training_recipe": {
+    "dataset": "official VisDrone2019-DET remapped to CampusFlow mobility classes",
+    "epochs": 30,
+    "image_size": 960,
+    "batch": 8,
+    "workers": 2,
+    "device": "0",
+    "optimizer": "auto",
+    "seed": 0
+  },
+  "pipeline": "CampusFlow_2_Process_Video_Colab.ipynb"
+}

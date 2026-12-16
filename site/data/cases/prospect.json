@@ -1,0 +1,1969 @@
+{
+  "format": "campusflow_public_case_v1",
+  "site_id": "prospect",
+  "title": "Prospect Avenue at Washington Road",
+  "description": "An intersection of Prospect Avenue and Washington Road, where heavily used campus pedestrian corridors meet.",
+  "analysis": {
+    "source_start_seconds": 0.0,
+    "source_end_seconds": 129.69623333333334,
+    "duration_seconds": 129.69623333333334,
+    "sample_fps": 10.0,
+    "frame": {
+      "width": 1920,
+      "height": 1080
+    },
+    "registration_reference_seconds": 60.0,
+    "activity": {
+      "processed_frames": 1297,
+      "mean_pedestrians_per_processed_frame": 17.09714726291442,
+      "mean_vehicles_per_processed_frame": 7.58905165767155
+    },
+    "timeline": [
+      {
+        "second": 0,
+        "processed_frames": 10,
+        "pedestrian_observations": 157,
+        "vehicle_observations": 80
+      },
+      {
+        "second": 1,
+        "processed_frames": 10,
+        "pedestrian_observations": 238,
+        "vehicle_observations": 93
+      },
+      {
+        "second": 2,
+        "processed_frames": 10,
+        "pedestrian_observations": 274,
+        "vehicle_observations": 100
+      },
+      {
+        "second": 3,
+        "processed_frames": 10,
+        "pedestrian_observations": 258,
+        "vehicle_observations": 100
+      },
+      {
+        "second": 4,
+        "processed_frames": 10,
+        "pedestrian_observations": 284,
+        "vehicle_observations": 100
+      },
+      {
+        "second": 5,
+        "processed_frames": 10,
+        "pedestrian_observations": 248,
+        "vehicle_observations": 99
+      },
+      {
+        "second": 6,
+        "processed_frames": 10,
+        "pedestrian_observations": 256,
+        "vehicle_observations": 100
+      },
+      {
+        "second": 7,
+        "processed_frames": 10,
+        "pedestrian_observations": 264,
+        "vehicle_observations": 90
+      },
+      {
+        "second": 8,
+        "processed_frames": 10,
+        "pedestrian_observations": 271,
+        "vehicle_observations": 96
+      },
+      {
+        "second": 9,
+        "processed_frames": 10,
+        "pedestrian_observations": 260,
+        "vehicle_observations": 104
+      },
+      {
+        "second": 10,
+        "processed_frames": 10,
+        "pedestrian_observations": 301,
+        "vehicle_observations": 107
+      },
+      {
+        "second": 11,
+        "processed_frames": 10,
+        "pedestrian_observations": 270,
+        "vehicle_observations": 83
+      },
+      {
+        "second": 12,
+        "processed_frames": 10,
+        "pedestrian_observations": 260,
+        "vehicle_observations": 85
+      },
+      {
+        "second": 13,
+        "processed_frames": 10,
+        "pedestrian_observations": 279,
+        "vehicle_observations": 82
+      },
+      {
+        "second": 14,
+        "processed_frames": 10,
+        "pedestrian_observations": 298,
+        "vehicle_observations": 88
+      },
+      {
+        "second": 15,
+        "processed_frames": 10,
+        "pedestrian_observations": 304,
+        "vehicle_observations": 87
+      },
+      {
+        "second": 16,
+        "processed_frames": 11,
+        "pedestrian_observations": 365,
+        "vehicle_observations": 91
+      },
+      {
+        "second": 17,
+        "processed_frames": 10,
+        "pedestrian_observations": 312,
+        "vehicle_observations": 76
+      },
+      {
+        "second": 18,
+        "processed_frames": 10,
+        "pedestrian_observations": 322,
+        "vehicle_observations": 70
+      },
+      {
+        "second": 19,
+        "processed_frames": 10,
+        "pedestrian_observations": 323,
+        "vehicle_observations": 70
+      },
+      {
+        "second": 20,
+        "processed_frames": 10,
+        "pedestrian_observations": 301,
+        "vehicle_observations": 80
+      },
+      {
+        "second": 21,
+        "processed_frames": 10,
+        "pedestrian_observations": 292,
+        "vehicle_observations": 80
+      },
+      {
+        "second": 22,
+        "processed_frames": 10,
+        "pedestrian_observations": 259,
+        "vehicle_observations": 78
+      },
+      {
+        "second": 23,
+        "processed_frames": 10,
+        "pedestrian_observations": 265,
+        "vehicle_observations": 78
+      },
+      {
+        "second": 24,
+        "processed_frames": 10,
+        "pedestrian_observations": 269,
+        "vehicle_observations": 78
+      },
+      {
+        "second": 25,
+        "processed_frames": 10,
+        "pedestrian_observations": 234,
+        "vehicle_observations": 72
+      },
+      {
+        "second": 26,
+        "processed_frames": 10,
+        "pedestrian_observations": 227,
+        "vehicle_observations": 64
+      },
+      {
+        "second": 27,
+        "processed_frames": 10,
+        "pedestrian_observations": 220,
+        "vehicle_observations": 61
+      },
+      {
+        "second": 28,
+        "processed_frames": 10,
+        "pedestrian_observations": 219,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 29,
+        "processed_frames": 10,
+        "pedestrian_observations": 203,
+        "vehicle_observations": 67
+      },
+      {
+        "second": 30,
+        "processed_frames": 10,
+        "pedestrian_observations": 235,
+        "vehicle_observations": 68
+      },
+      {
+        "second": 31,
+        "processed_frames": 10,
+        "pedestrian_observations": 250,
+        "vehicle_observations": 70
+      },
+      {
+        "second": 32,
+        "processed_frames": 10,
+        "pedestrian_observations": 262,
+        "vehicle_observations": 67
+      },
+      {
+        "second": 33,
+        "processed_frames": 9,
+        "pedestrian_observations": 214,
+        "vehicle_observations": 67
+      },
+      {
+        "second": 34,
+        "processed_frames": 10,
+        "pedestrian_observations": 246,
+        "vehicle_observations": 65
+      },
+      {
+        "second": 35,
+        "processed_frames": 10,
+        "pedestrian_observations": 208,
+        "vehicle_observations": 62
+      },
+      {
+        "second": 36,
+        "processed_frames": 10,
+        "pedestrian_observations": 188,
+        "vehicle_observations": 61
+      },
+      {
+        "second": 37,
+        "processed_frames": 10,
+        "pedestrian_observations": 174,
+        "vehicle_observations": 64
+      },
+      {
+        "second": 38,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 68
+      },
+      {
+        "second": 39,
+        "processed_frames": 10,
+        "pedestrian_observations": 140,
+        "vehicle_observations": 67
+      },
+      {
+        "second": 40,
+        "processed_frames": 10,
+        "pedestrian_observations": 142,
+        "vehicle_observations": 50
+      },
+      {
+        "second": 41,
+        "processed_frames": 10,
+        "pedestrian_observations": 127,
+        "vehicle_observations": 54
+      },
+      {
+        "second": 42,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 43,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 66
+      },
+      {
+        "second": 44,
+        "processed_frames": 10,
+        "pedestrian_observations": 127,
+        "vehicle_observations": 75
+      },
+      {
+        "second": 45,
+        "processed_frames": 10,
+        "pedestrian_observations": 83,
+        "vehicle_observations": 80
+      },
+      {
+        "second": 46,
+        "processed_frames": 10,
+        "pedestrian_observations": 53,
+        "vehicle_observations": 98
+      },
+      {
+        "second": 47,
+        "processed_frames": 10,
+        "pedestrian_observations": 65,
+        "vehicle_observations": 99
+      },
+      {
+        "second": 48,
+        "processed_frames": 10,
+        "pedestrian_observations": 67,
+        "vehicle_observations": 82
+      },
+      {
+        "second": 49,
+        "processed_frames": 10,
+        "pedestrian_observations": 89,
+        "vehicle_observations": 80
+      },
+      {
+        "second": 50,
+        "processed_frames": 11,
+        "pedestrian_observations": 122,
+        "vehicle_observations": 89
+      },
+      {
+        "second": 51,
+        "processed_frames": 10,
+        "pedestrian_observations": 111,
+        "vehicle_observations": 90
+      },
+      {
+        "second": 52,
+        "processed_frames": 10,
+        "pedestrian_observations": 101,
+        "vehicle_observations": 104
+      },
+      {
+        "second": 53,
+        "processed_frames": 10,
+        "pedestrian_observations": 98,
+        "vehicle_observations": 92
+      },
+      {
+        "second": 54,
+        "processed_frames": 10,
+        "pedestrian_observations": 106,
+        "vehicle_observations": 90
+      },
+      {
+        "second": 55,
+        "processed_frames": 10,
+        "pedestrian_observations": 142,
+        "vehicle_observations": 90
+      },
+      {
+        "second": 56,
+        "processed_frames": 10,
+        "pedestrian_observations": 150,
+        "vehicle_observations": 90
+      },
+      {
+        "second": 57,
+        "processed_frames": 10,
+        "pedestrian_observations": 155,
+        "vehicle_observations": 85
+      },
+      {
+        "second": 58,
+        "processed_frames": 10,
+        "pedestrian_observations": 141,
+        "vehicle_observations": 90
+      },
+      {
+        "second": 59,
+        "processed_frames": 10,
+        "pedestrian_observations": 162,
+        "vehicle_observations": 84
+      },
+      {
+        "second": 60,
+        "processed_frames": 10,
+        "pedestrian_observations": 164,
+        "vehicle_observations": 77
+      },
+      {
+        "second": 61,
+        "processed_frames": 10,
+        "pedestrian_observations": 144,
+        "vehicle_observations": 71
+      },
+      {
+        "second": 62,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 78
+      },
+      {
+        "second": 63,
+        "processed_frames": 10,
+        "pedestrian_observations": 137,
+        "vehicle_observations": 70
+      },
+      {
+        "second": 64,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 65
+      },
+      {
+        "second": 65,
+        "processed_frames": 10,
+        "pedestrian_observations": 128,
+        "vehicle_observations": 70
+      },
+      {
+        "second": 66,
+        "processed_frames": 9,
+        "pedestrian_observations": 145,
+        "vehicle_observations": 72
+      },
+      {
+        "second": 67,
+        "processed_frames": 10,
+        "pedestrian_observations": 181,
+        "vehicle_observations": 80
+      },
+      {
+        "second": 68,
+        "processed_frames": 10,
+        "pedestrian_observations": 163,
+        "vehicle_observations": 74
+      },
+      {
+        "second": 69,
+        "processed_frames": 10,
+        "pedestrian_observations": 141,
+        "vehicle_observations": 73
+      },
+      {
+        "second": 70,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 84
+      },
+      {
+        "second": 71,
+        "processed_frames": 10,
+        "pedestrian_observations": 183,
+        "vehicle_observations": 94
+      },
+      {
+        "second": 72,
+        "processed_frames": 10,
+        "pedestrian_observations": 163,
+        "vehicle_observations": 102
+      },
+      {
+        "second": 73,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 119
+      },
+      {
+        "second": 74,
+        "processed_frames": 10,
+        "pedestrian_observations": 170,
+        "vehicle_observations": 106
+      },
+      {
+        "second": 75,
+        "processed_frames": 10,
+        "pedestrian_observations": 146,
+        "vehicle_observations": 91
+      },
+      {
+        "second": 76,
+        "processed_frames": 10,
+        "pedestrian_observations": 147,
+        "vehicle_observations": 80
+      },
+      {
+        "second": 77,
+        "processed_frames": 10,
+        "pedestrian_observations": 110,
+        "vehicle_observations": 71
+      },
+      {
+        "second": 78,
+        "processed_frames": 10,
+        "pedestrian_observations": 129,
+        "vehicle_observations": 65
+      },
+      {
+        "second": 79,
+        "processed_frames": 10,
+        "pedestrian_observations": 129,
+        "vehicle_observations": 59
+      },
+      {
+        "second": 80,
+        "processed_frames": 10,
+        "pedestrian_observations": 104,
+        "vehicle_observations": 59
+      },
+      {
+        "second": 81,
+        "processed_frames": 10,
+        "pedestrian_observations": 131,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 82,
+        "processed_frames": 10,
+        "pedestrian_observations": 144,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 83,
+        "processed_frames": 11,
+        "pedestrian_observations": 124,
+        "vehicle_observations": 65
+      },
+      {
+        "second": 84,
+        "processed_frames": 10,
+        "pedestrian_observations": 106,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 85,
+        "processed_frames": 10,
+        "pedestrian_observations": 114,
+        "vehicle_observations": 58
+      },
+      {
+        "second": 86,
+        "processed_frames": 10,
+        "pedestrian_observations": 121,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 87,
+        "processed_frames": 10,
+        "pedestrian_observations": 116,
+        "vehicle_observations": 56
+      },
+      {
+        "second": 88,
+        "processed_frames": 10,
+        "pedestrian_observations": 126,
+        "vehicle_observations": 58
+      },
+      {
+        "second": 89,
+        "processed_frames": 10,
+        "pedestrian_observations": 160,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 90,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 91,
+        "processed_frames": 10,
+        "pedestrian_observations": 138,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 92,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 93,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 94,
+        "processed_frames": 10,
+        "pedestrian_observations": 167,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 95,
+        "processed_frames": 10,
+        "pedestrian_observations": 143,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 96,
+        "processed_frames": 10,
+        "pedestrian_observations": 140,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 97,
+        "processed_frames": 10,
+        "pedestrian_observations": 120,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 98,
+        "processed_frames": 10,
+        "pedestrian_observations": 136,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 99,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 56
+      },
+      {
+        "second": 100,
+        "processed_frames": 9,
+        "pedestrian_observations": 133,
+        "vehicle_observations": 58
+      },
+      {
+        "second": 101,
+        "processed_frames": 10,
+        "pedestrian_observations": 125,
+        "vehicle_observations": 70
+      },
+      {
+        "second": 102,
+        "processed_frames": 10,
+        "pedestrian_observations": 111,
+        "vehicle_observations": 72
+      },
+      {
+        "second": 103,
+        "processed_frames": 10,
+        "pedestrian_observations": 123,
+        "vehicle_observations": 84
+      },
+      {
+        "second": 104,
+        "processed_frames": 10,
+        "pedestrian_observations": 123,
+        "vehicle_observations": 89
+      },
+      {
+        "second": 105,
+        "processed_frames": 10,
+        "pedestrian_observations": 131,
+        "vehicle_observations": 89
+      },
+      {
+        "second": 106,
+        "processed_frames": 10,
+        "pedestrian_observations": 138,
+        "vehicle_observations": 85
+      },
+      {
+        "second": 107,
+        "processed_frames": 10,
+        "pedestrian_observations": 134,
+        "vehicle_observations": 87
+      },
+      {
+        "second": 108,
+        "processed_frames": 10,
+        "pedestrian_observations": 135,
+        "vehicle_observations": 73
+      },
+      {
+        "second": 109,
+        "processed_frames": 10,
+        "pedestrian_observations": 121,
+        "vehicle_observations": 73
+      },
+      {
+        "second": 110,
+        "processed_frames": 10,
+        "pedestrian_observations": 115,
+        "vehicle_observations": 74
+      },
+      {
+        "second": 111,
+        "processed_frames": 10,
+        "pedestrian_observations": 124,
+        "vehicle_observations": 63
+      },
+      {
+        "second": 112,
+        "processed_frames": 10,
+        "pedestrian_observations": 132,
+        "vehicle_observations": 61
+      },
+      {
+        "second": 113,
+        "processed_frames": 10,
+        "pedestrian_observations": 148,
+        "vehicle_observations": 72
+      },
+      {
+        "second": 114,
+        "processed_frames": 10,
+        "pedestrian_observations": 161,
+        "vehicle_observations": 62
+      },
+      {
+        "second": 115,
+        "processed_frames": 10,
+        "pedestrian_observations": 160,
+        "vehicle_observations": 62
+      },
+      {
+        "second": 116,
+        "processed_frames": 11,
+        "pedestrian_observations": 197,
+        "vehicle_observations": 66
+      },
+      {
+        "second": 117,
+        "processed_frames": 10,
+        "pedestrian_observations": 156,
+        "vehicle_observations": 58
+      },
+      {
+        "second": 118,
+        "processed_frames": 10,
+        "pedestrian_observations": 123,
+        "vehicle_observations": 63
+      },
+      {
+        "second": 119,
+        "processed_frames": 10,
+        "pedestrian_observations": 127,
+        "vehicle_observations": 67
+      },
+      {
+        "second": 120,
+        "processed_frames": 10,
+        "pedestrian_observations": 145,
+        "vehicle_observations": 76
+      },
+      {
+        "second": 121,
+        "processed_frames": 10,
+        "pedestrian_observations": 152,
+        "vehicle_observations": 99
+      },
+      {
+        "second": 122,
+        "processed_frames": 10,
+        "pedestrian_observations": 159,
+        "vehicle_observations": 114
+      },
+      {
+        "second": 123,
+        "processed_frames": 10,
+        "pedestrian_observations": 147,
+        "vehicle_observations": 109
+      },
+      {
+        "second": 124,
+        "processed_frames": 10,
+        "pedestrian_observations": 153,
+        "vehicle_observations": 103
+      },
+      {
+        "second": 125,
+        "processed_frames": 10,
+        "pedestrian_observations": 144,
+        "vehicle_observations": 84
+      },
+      {
+        "second": 126,
+        "processed_frames": 10,
+        "pedestrian_observations": 145,
+        "vehicle_observations": 71
+      },
+      {
+        "second": 127,
+        "processed_frames": 10,
+        "pedestrian_observations": 139,
+        "vehicle_observations": 60
+      },
+      {
+        "second": 128,
+        "processed_frames": 10,
+        "pedestrian_observations": 139,
+        "vehicle_observations": 50
+      },
+      {
+        "second": 129,
+        "processed_frames": 6,
+        "pedestrian_observations": 84,
+        "vehicle_observations": 30
+      }
+    ],
+    "line_passes": [
+      {
+        "line_id": "line_1797210317693",
+        "line_name": "left enter",
+        "class_name": "pedestrian",
+        "direction": "negative_to_positive",
+        "image_direction": "right to left",
+        "passes": 10,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210317693",
+        "line_name": "left enter",
+        "class_name": "pedestrian",
+        "direction": "positive_to_negative",
+        "image_direction": "left to right",
+        "passes": 3,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210293810",
+        "line_name": "lower crosswalk",
+        "class_name": "pedestrian",
+        "direction": "negative_to_positive",
+        "image_direction": "right to left",
+        "passes": 9,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210293810",
+        "line_name": "lower crosswalk",
+        "class_name": "pedestrian",
+        "direction": "positive_to_negative",
+        "image_direction": "left to right",
+        "passes": 4,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210322989",
+        "line_name": "lower enter",
+        "class_name": "pedestrian",
+        "direction": "negative_to_positive",
+        "image_direction": "top to bottom",
+        "passes": 3,
+        "at_frame_edge": true
+      },
+      {
+        "line_id": "line_1797210322989",
+        "line_name": "lower enter",
+        "class_name": "pedestrian",
+        "direction": "positive_to_negative",
+        "image_direction": "bottom to top",
+        "passes": 1,
+        "at_frame_edge": true
+      },
+      {
+        "line_id": "line_1797210322989",
+        "line_name": "lower enter",
+        "class_name": "vehicle",
+        "direction": "negative_to_positive",
+        "image_direction": "top to bottom",
+        "passes": 1,
+        "at_frame_edge": true
+      },
+      {
+        "line_id": "line_1797210271232",
+        "line_name": "prospect",
+        "class_name": "pedestrian",
+        "direction": "positive_to_negative",
+        "image_direction": "left to right",
+        "passes": 1,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210271232",
+        "line_name": "prospect",
+        "class_name": "vehicle",
+        "direction": "negative_to_positive",
+        "image_direction": "right to left",
+        "passes": 3,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210271232",
+        "line_name": "prospect",
+        "class_name": "vehicle",
+        "direction": "positive_to_negative",
+        "image_direction": "left to right",
+        "passes": 6,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210286982",
+        "line_name": "right crosswalk",
+        "class_name": "pedestrian",
+        "direction": "negative_to_positive",
+        "image_direction": "bottom to top",
+        "passes": 9,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210286982",
+        "line_name": "right crosswalk",
+        "class_name": "pedestrian",
+        "direction": "positive_to_negative",
+        "image_direction": "top to bottom",
+        "passes": 12,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210286982",
+        "line_name": "right crosswalk",
+        "class_name": "vehicle",
+        "direction": "positive_to_negative",
+        "image_direction": "top to bottom",
+        "passes": 1,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210310070",
+        "line_name": "right enter",
+        "class_name": "any",
+        "direction": "any",
+        "image_direction": "any",
+        "passes": 0,
+        "at_frame_edge": true
+      },
+      {
+        "line_id": "line_1797210280844",
+        "line_name": "upper crosswalk",
+        "class_name": "pedestrian",
+        "direction": "positive_to_negative",
+        "image_direction": "left to right",
+        "passes": 3,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210305078",
+        "line_name": "upper enter",
+        "class_name": "pedestrian",
+        "direction": "negative_to_positive",
+        "image_direction": "bottom to top",
+        "passes": 3,
+        "at_frame_edge": true
+      },
+      {
+        "line_id": "line_1797210266013",
+        "line_name": "washington",
+        "class_name": "pedestrian",
+        "direction": "negative_to_positive",
+        "image_direction": "top to bottom",
+        "passes": 1,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210266013",
+        "line_name": "washington",
+        "class_name": "vehicle",
+        "direction": "negative_to_positive",
+        "image_direction": "top to bottom",
+        "passes": 10,
+        "at_frame_edge": false
+      },
+      {
+        "line_id": "line_1797210266013",
+        "line_name": "washington",
+        "class_name": "vehicle",
+        "direction": "positive_to_negative",
+        "image_direction": "bottom to top",
+        "passes": 14,
+        "at_frame_edge": false
+      }
+    ],
+    "analysis_lines": [
+      {
+        "line_id": "line_1797210293810",
+        "name": "Lower crosswalk",
+        "class_name": "pedestrian",
+        "image_direction": "right to left",
+        "passes": 9
+      },
+      {
+        "line_id": "line_1797210293810",
+        "name": "Lower crosswalk",
+        "class_name": "pedestrian",
+        "image_direction": "left to right",
+        "passes": 4
+      },
+      {
+        "line_id": "line_1797210271232",
+        "name": "Prospect Avenue",
+        "class_name": "vehicle",
+        "image_direction": "right to left",
+        "passes": 3
+      },
+      {
+        "line_id": "line_1797210271232",
+        "name": "Prospect Avenue",
+        "class_name": "vehicle",
+        "image_direction": "left to right",
+        "passes": 6
+      },
+      {
+        "line_id": "line_1797210286982",
+        "name": "Right crosswalk",
+        "class_name": "pedestrian",
+        "image_direction": "bottom to top",
+        "passes": 9
+      },
+      {
+        "line_id": "line_1797210286982",
+        "name": "Right crosswalk",
+        "class_name": "pedestrian",
+        "image_direction": "top to bottom",
+        "passes": 12
+      },
+      {
+        "line_id": "line_1797210280844",
+        "name": "Upper crosswalk",
+        "class_name": "pedestrian",
+        "image_direction": "left to right",
+        "passes": 3
+      },
+      {
+        "line_id": "line_1797210266013",
+        "name": "Washington Road",
+        "class_name": "vehicle",
+        "image_direction": "top to bottom",
+        "passes": 10
+      },
+      {
+        "line_id": "line_1797210266013",
+        "name": "Washington Road",
+        "class_name": "vehicle",
+        "image_direction": "bottom to top",
+        "passes": 14
+      }
+    ],
+    "crosswalk_use": {
+      "available": true,
+      "line_ids": [
+        "study_washington_centerline",
+        "study_prospect_centerline"
+      ],
+      "marked": 35,
+      "outside_marked": 11,
+      "uncertain": 2,
+      "eligible_passes": 48,
+      "classified_passes": 46,
+      "marked_fraction_of_classified": 0.7608695652173914,
+      "edge_margin_pixels": 5.0,
+      "definition": "Observed pedestrian passes of the study line, classified by where the track met the line. Passes near a crosswalk edge or off the mapped roadway are uncertain. This covers only the roadway section the line spans, and passes are not unique people or verified complete crossings.",
+      "study_lines": [
+        {
+          "id": "study_washington_centerline",
+          "points": [
+            [
+              651,
+              0
+            ],
+            [
+              718,
+              1080
+            ]
+          ]
+        },
+        {
+          "id": "study_prospect_centerline",
+          "points": [
+            [
+              829,
+              632
+            ],
+            [
+              1915,
+              610
+            ]
+          ]
+        }
+      ]
+    },
+    "line_event_definition": "A pass is one track observed clearly on one side of the line and then the other, with no gap over 1.0 s. Positions within 2 px of the line are treated as undecided, and repeat passes within 1 s are ignored. Passes are not unique people, vehicles, or trips.",
+    "recording": {
+      "start_utc": "2026-11-17T17:10:20Z",
+      "display_time_zone": "America/New_York",
+      "source": "File creation_time",
+      "camera_clock_verified": false
+    },
+    "media": {
+      "available": true,
+      "video": "tracking.mp4",
+      "poster": "poster.jpg",
+      "message": "Green boxes are pedestrians and blue boxes are vehicles. Trails show recent positions.",
+      "scene": "scene.jpg"
+    }
+  },
+  "geometry": {
+    "available": true,
+    "areas": [
+      {
+        "id": "area_1797209985393",
+        "name": "building 1",
+        "label": "building 1",
+        "kind": "building",
+        "polygon": [
+          [
+            432,
+            17
+          ],
+          [
+            458,
+            252
+          ],
+          [
+            349,
+            256
+          ],
+          [
+            367,
+            366
+          ],
+          [
+            129,
+            384
+          ],
+          [
+            171,
+            680
+          ],
+          [
+            383,
+            649
+          ],
+          [
+            417,
+            1070
+          ],
+          [
+            12,
+            1062
+          ],
+          [
+            4,
+            13
+          ]
+        ]
+      },
+      {
+        "id": "area_1797209999029",
+        "name": "building 2",
+        "label": "building 2",
+        "kind": "building",
+        "polygon": [
+          [
+            894,
+            1070
+          ],
+          [
+            901,
+            941
+          ],
+          [
+            1912,
+            1039
+          ],
+          [
+            1908,
+            1066
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210008891",
+        "name": "building 3",
+        "label": "building 3",
+        "kind": "building",
+        "polygon": [
+          [
+            1204,
+            824
+          ],
+          [
+            1200,
+            846
+          ],
+          [
+            1265,
+            858
+          ],
+          [
+            1272,
+            827
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210015656",
+        "name": "building 4",
+        "label": "building 4",
+        "kind": "building",
+        "polygon": [
+          [
+            1026,
+            843
+          ],
+          [
+            1026,
+            865
+          ],
+          [
+            1057,
+            869
+          ],
+          [
+            1053,
+            850
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210030858",
+        "name": "building 5",
+        "label": "building 5",
+        "kind": "building",
+        "polygon": [
+          [
+            882,
+            10
+          ],
+          [
+            886,
+            123
+          ],
+          [
+            1102,
+            294
+          ],
+          [
+            1882,
+            369
+          ],
+          [
+            1912,
+            21
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210054676",
+        "name": "building 6",
+        "label": "building 6",
+        "kind": "building",
+        "polygon": [
+          [
+            1734,
+            498
+          ],
+          [
+            1734,
+            475
+          ],
+          [
+            1783,
+            475
+          ],
+          [
+            1783,
+            521
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210057780",
+        "name": "building 7",
+        "label": "building 7",
+        "kind": "building",
+        "polygon": [
+          [
+            1511,
+            441
+          ],
+          [
+            1511,
+            475
+          ],
+          [
+            1579,
+            475
+          ],
+          [
+            1579,
+            437
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210060789",
+        "name": "building 8",
+        "label": "building 8",
+        "kind": "building",
+        "polygon": [
+          [
+            1314,
+            419
+          ],
+          [
+            1314,
+            449
+          ],
+          [
+            1390,
+            449
+          ],
+          [
+            1390,
+            419
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210071491",
+        "name": "building 9",
+        "label": "building 9",
+        "kind": "building",
+        "polygon": [
+          [
+            1091,
+            392
+          ],
+          [
+            1091,
+            434
+          ],
+          [
+            1181,
+            434
+          ],
+          [
+            1178,
+            396
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210075844",
+        "name": "building 10",
+        "label": "building 10",
+        "kind": "building",
+        "polygon": [
+          [
+            1197,
+            460
+          ],
+          [
+            1197,
+            483
+          ],
+          [
+            1231,
+            483
+          ],
+          [
+            1231,
+            453
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210108542",
+        "name": "road 11",
+        "label": "road 11",
+        "kind": "road",
+        "polygon": [
+          [
+            496,
+            10
+          ],
+          [
+            606,
+            1074
+          ],
+          [
+            818,
+            1066
+          ],
+          [
+            769,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210127749",
+        "name": "road 12",
+        "label": "road 12",
+        "kind": "road",
+        "polygon": [
+          [
+            826,
+            979
+          ],
+          [
+            901,
+            805
+          ],
+          [
+            1060,
+            744
+          ],
+          [
+            1916,
+            816
+          ],
+          [
+            1916,
+            585
+          ],
+          [
+            951,
+            479
+          ],
+          [
+            837,
+            388
+          ],
+          [
+            780,
+            138
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210146735",
+        "name": "intersection 13",
+        "label": "intersection 13",
+        "kind": "intersection",
+        "polygon": [
+          [
+            799,
+            282
+          ],
+          [
+            519,
+            222
+          ],
+          [
+            587,
+            930
+          ],
+          [
+            829,
+            945
+          ],
+          [
+            879,
+            843
+          ],
+          [
+            992,
+            759
+          ],
+          [
+            992,
+            483
+          ],
+          [
+            867,
+            411
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210171107",
+        "name": "crossing 14",
+        "label": "crossing 14",
+        "kind": "crossing",
+        "polygon": [
+          [
+            572,
+            729
+          ],
+          [
+            587,
+            869
+          ],
+          [
+            860,
+            873
+          ],
+          [
+            909,
+            820
+          ],
+          [
+            977,
+            763
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210181625",
+        "name": "crossing 15",
+        "label": "crossing 15",
+        "kind": "crossing",
+        "polygon": [
+          [
+            848,
+            869
+          ],
+          [
+            795,
+            286
+          ],
+          [
+            860,
+            407
+          ],
+          [
+            943,
+            468
+          ],
+          [
+            973,
+            759
+          ],
+          [
+            916,
+            809
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210191459",
+        "name": "crossing 16",
+        "label": "crossing 16",
+        "kind": "crossing",
+        "polygon": [
+          [
+            879,
+            437
+          ],
+          [
+            534,
+            362
+          ],
+          [
+            523,
+            222
+          ],
+          [
+            795,
+            282
+          ],
+          [
+            833,
+            369
+          ]
+        ]
+      },
+      {
+        "id": "area_1797210211292",
+        "name": "occlusion 17",
+        "label": "occlusion 17",
+        "kind": "occlusion",
+        "polygon": [
+          [
+            1908,
+            839
+          ],
+          [
+            1814,
+            865
+          ],
+          [
+            1806,
+            937
+          ],
+          [
+            1912,
+            1017
+          ]
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "id": "line_1797210266013",
+        "name": "washington",
+        "label": "washington",
+        "points": [
+          [
+            557,
+            562
+          ],
+          [
+            818,
+            589
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210271232",
+        "name": "prospect",
+        "label": "prospect",
+        "points": [
+          [
+            1064,
+            498
+          ],
+          [
+            1068,
+            740
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210280844",
+        "name": "upper crosswalk",
+        "label": "upper crosswalk",
+        "points": [
+          [
+            667,
+            256
+          ],
+          [
+            670,
+            381
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210286982",
+        "name": "right crosswalk",
+        "label": "right crosswalk",
+        "points": [
+          [
+            973,
+            627
+          ],
+          [
+            829,
+            634
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210293810",
+        "name": "lower crosswalk",
+        "label": "lower crosswalk",
+        "points": [
+          [
+            693,
+            737
+          ],
+          [
+            701,
+            869
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210305078",
+        "name": "upper enter",
+        "label": "upper enter",
+        "points": [
+          [
+            856,
+            2
+          ],
+          [
+            432,
+            17
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210310070",
+        "name": "right enter",
+        "label": "right enter",
+        "points": [
+          [
+            1912,
+            282
+          ],
+          [
+            1916,
+            1021
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210317693",
+        "name": "left enter",
+        "label": "left enter",
+        "points": [
+          [
+            371,
+            377
+          ],
+          [
+            390,
+            634
+          ]
+        ]
+      },
+      {
+        "id": "line_1797210322989",
+        "name": "lower enter",
+        "label": "lower enter",
+        "points": [
+          [
+            417,
+            1066
+          ],
+          [
+            890,
+            1066
+          ]
+        ]
+      }
+    ],
+    "metrics": {
+      "format": "campusflow_geometry_summary_v1",
+      "intersection_cooccupancy": [
+        {
+          "area_id": "area_1797210146735",
+          "area_name": "intersection 13",
+          "eligible_processed_frames": 1297,
+          "cooccupancy_frames": 671,
+          "cooccupancy_fraction": 0.5173477255204317,
+          "episodes": [
+            {
+              "start_frame": 105,
+              "end_frame": 225,
+              "start_seconds": 10.5105,
+              "end_seconds": 22.489133,
+              "duration_seconds": 12.079
+            },
+            {
+              "start_frame": 293,
+              "end_frame": 359,
+              "start_seconds": 29.295933,
+              "end_seconds": 35.902533,
+              "duration_seconds": 6.707
+            },
+            {
+              "start_frame": 443,
+              "end_frame": 443,
+              "start_seconds": 44.310933,
+              "end_seconds": 44.310933,
+              "duration_seconds": 0.1
+            },
+            {
+              "start_frame": 465,
+              "end_frame": 466,
+              "start_seconds": 46.513133,
+              "end_seconds": 46.613233,
+              "duration_seconds": 0.2
+            },
+            {
+              "start_frame": 468,
+              "end_frame": 473,
+              "start_seconds": 46.813433,
+              "end_seconds": 47.313933,
+              "duration_seconds": 0.6
+            },
+            {
+              "start_frame": 475,
+              "end_frame": 490,
+              "start_seconds": 47.514133,
+              "end_seconds": 49.015633,
+              "duration_seconds": 1.602
+            },
+            {
+              "start_frame": 498,
+              "end_frame": 541,
+              "start_seconds": 49.816433,
+              "end_seconds": 54.087367,
+              "duration_seconds": 4.371
+            },
+            {
+              "start_frame": 552,
+              "end_frame": 568,
+              "start_seconds": 55.188467,
+              "end_seconds": 56.790067,
+              "duration_seconds": 1.702
+            },
+            {
+              "start_frame": 602,
+              "end_frame": 614,
+              "start_seconds": 60.193467,
+              "end_seconds": 61.394667,
+              "duration_seconds": 1.301
+            },
+            {
+              "start_frame": 618,
+              "end_frame": 636,
+              "start_seconds": 61.795067,
+              "end_seconds": 63.596867,
+              "duration_seconds": 1.902
+            },
+            {
+              "start_frame": 641,
+              "end_frame": 702,
+              "start_seconds": 64.097367,
+              "end_seconds": 70.203467,
+              "duration_seconds": 6.206
+            },
+            {
+              "start_frame": 704,
+              "end_frame": 750,
+              "start_seconds": 70.403667,
+              "end_seconds": 75.008267,
+              "duration_seconds": 4.705
+            },
+            {
+              "start_frame": 988,
+              "end_frame": 1037,
+              "start_seconds": 98.7987,
+              "end_seconds": 103.7036,
+              "duration_seconds": 5.005
+            },
+            {
+              "start_frame": 1039,
+              "end_frame": 1083,
+              "start_seconds": 103.9038,
+              "end_seconds": 108.3082,
+              "duration_seconds": 4.504
+            },
+            {
+              "start_frame": 1086,
+              "end_frame": 1091,
+              "start_seconds": 108.6085,
+              "end_seconds": 109.109,
+              "duration_seconds": 0.6
+            },
+            {
+              "start_frame": 1093,
+              "end_frame": 1093,
+              "start_seconds": 109.3092,
+              "end_seconds": 109.3092,
+              "duration_seconds": 0.1
+            },
+            {
+              "start_frame": 1097,
+              "end_frame": 1097,
+              "start_seconds": 109.7096,
+              "end_seconds": 109.7096,
+              "duration_seconds": 0.1
+            },
+            {
+              "start_frame": 1100,
+              "end_frame": 1120,
+              "start_seconds": 110.0099,
+              "end_seconds": 112.0119,
+              "duration_seconds": 2.102
+            },
+            {
+              "start_frame": 1124,
+              "end_frame": 1144,
+              "start_seconds": 112.4123,
+              "end_seconds": 114.4143,
+              "duration_seconds": 2.102
+            },
+            {
+              "start_frame": 1147,
+              "end_frame": 1155,
+              "start_seconds": 114.7146,
+              "end_seconds": 115.5154,
+              "duration_seconds": 0.901
+            },
+            {
+              "start_frame": 1157,
+              "end_frame": 1168,
+              "start_seconds": 115.7156,
+              "end_seconds": 116.783333,
+              "duration_seconds": 1.168
+            },
+            {
+              "start_frame": 1172,
+              "end_frame": 1174,
+              "start_seconds": 117.183733,
+              "end_seconds": 117.383933,
+              "duration_seconds": 0.3
+            },
+            {
+              "start_frame": 1178,
+              "end_frame": 1183,
+              "start_seconds": 117.784333,
+              "end_seconds": 118.284833,
+              "duration_seconds": 0.601
+            },
+            {
+              "start_frame": 1185,
+              "end_frame": 1185,
+              "start_seconds": 118.485033,
+              "end_seconds": 118.485033,
+              "duration_seconds": 0.1
+            },
+            {
+              "start_frame": 1187,
+              "end_frame": 1266,
+              "start_seconds": 118.685233,
+              "end_seconds": 126.593133,
+              "duration_seconds": 8.008
+            }
+          ],
+          "episode_count": 25,
+          "definition": "At least one observed pedestrian and one observed vehicle inside this intersection polygon in the same processed frame. This is co-occupancy, not a conflict or safety measure."
+        }
+      ],
+      "marked_crosswalk_use": {
+        "available": true,
+        "line_ids": [
+          "study_washington_centerline",
+          "study_prospect_centerline"
+        ],
+        "marked": 35,
+        "outside_marked": 11,
+        "uncertain": 2,
+        "eligible_passes": 48,
+        "classified_passes": 46,
+        "marked_fraction_of_classified": 0.7608695652173914,
+        "edge_margin_pixels": 5.0,
+        "definition": "Observed pedestrian passes of the study line, classified by where the track met the line. Passes near a crosswalk edge or off the mapped roadway are uncertain. This covers only the roadway section the line spans, and passes are not unique people or verified complete crossings."
+      }
+    }
+  },
+  "evaluation": {
+    "frames_checked": 12,
+    "iou_threshold": 0.5,
+    "metrics": {
+      "pedestrian": {
+        "tp": 132,
+        "fp": 72,
+        "fn": 121,
+        "precision": 0.6470588235294118,
+        "recall": 0.5217391304347826,
+        "f1": 0.5776805251641138
+      },
+      "vehicle": {
+        "tp": 68,
+        "fp": 17,
+        "fn": 1,
+        "precision": 0.8,
+        "recall": 0.9855072463768116,
+        "f1": 0.8831168831168831
+      }
+    },
+    "note": "Observed tracked boxes in reviewed frames only. This does not validate track identity, line passes, or co-occupancy. Review started from model suggestions that were then corrected by hand."
+  },
+  "provenance": {
+    "model_sha256": "556c676c5404d53c13dc56f4bc7dd450ebc42e1d655c1bcf8ad1cc760a66ac48",
+    "model_architecture": "YOLO11s",
+    "input_video_sha256": "25b8138be00db775455ade5c43a0e604ac98e8cfbcea601fd9dac6f281117712",
+    "run_code_sha256": "3eb0f9adbb0abdc5022ecf665c49425e393ec540520897b5b107baf6b8867341",
+    "run_name": "prospect_full_run",
+    "tracks_sha256": "2c4270e3b1dc67d2dbff3f7c79ff607c8692618d5a319d7f3bff92b470bfa30a",
+    "metric_code_sha256": "13aff9921363006e5753b9f6ca328678536e526bcd31c38dc30d83c564dea02f",
+    "geometry_scene_id": "prospect_washington_01"
+  },
+  "limitations": [
+    "These are observations within one processed clip, not counts of all trips or typical daily demand.",
+    "There may be missed detections or fragmented trajectories. Treat these results as an analysis of broad movement patterns, not individual counts.",
+    "A line pass is not independently manually validated and does not establish safety, conflict, or collision risk."
+  ]
+}

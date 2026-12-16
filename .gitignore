@@ -1,18 +1,26 @@
-/*
-!/.gitignore
-!/index.html
-!/municipal.css
-!/municipal.js
-!/site-data/
-/site-data/*
-!/site-data/mccosh/
-!/site-data/prospect/
-/site-data/*/*
-!/site-data/*/geometry.json
-!/site-data/*/report.json
-!/site-data/*/movement_report.json
-!/site-data/*/validation_report.json
-!/site-data/*/roadway_paths.png
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
 
-!/site-data/*/study.json
-!/site-data/*/video.mp4
+# Not in the public repository: datasets, footage frames and labels, case runs,
+# figures and the written report, and the private project record. (Files already tracked in the
+# private repository stay tracked.)
+/datasets/
+/data/
+/outputs/
+/assets/
+/runs/
+/private/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.AVI
+*.mkv
+*.MKV
+*.webm
+*.WEBM
+!site/assets/cases/*/tracking.mp4
+_site/

@@ -1,0 +1,14 @@
+# Core video and data processing
+opencv-python>=4.10,<5
+# Keep NumPy 1.x until every binary CV dependency is confirmed NumPy-2-ready.
+numpy>=1.26,<2
+pandas>=2.2,<3
+pyarrow>=23,<24
+PyYAML>=6.0,<7
+certifi>=2024.0
+matplotlib>=3.8,<4
+
+# Detection and tracking (installs PyTorch as a dependency)
+# Same version as the processing notebook. Training used 8.4.221 (notebook 1).
+ultralytics==8.4.237
+lap>=0.5.12
